@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T03:56:51.109Z",
+  "lastUpdated": "2026-12-02T04:27:01.769Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -391,16 +391,21 @@
           "title": "Admins may be unable to create enrollment profiles for Android Open-Source Project (AOSP) devices in Microsoft Intune",
           "startTime": "2026-11-27T07:30:00Z",
           "endTime": null,
-          "lastModified": "2026-12-02T02:48:25.967Z",
+          "lastModified": "2026-12-02T04:13:31.523Z",
           "status": "serviceDegradation",
           "severity": "incident",
           "userImpact": "Admins may be unable to create enrollment profiles for AOSP devices in Microsoft Intune.",
           "scopeOfImpact": "Any admin attempting to create enrollment profiles that are either user-based profiles or user-less profiles and have less than a 90-day duration for AOSP devices in Microsoft Intune may be affected. This section may be updated as our investigation continues.\r\n\r\nStart time: Friday, November 27, 2026, at 7:30 AM UTC",
           "rootCause": "A recent service change incorporated a new authentication component; however, the request flow responsible for facilitating the creation of AOSP enrollment profiles is using the legacy authentication component, which is causing impact.",
-          "nextUpdateBy": "Wednesday, December 2, 2026, at 6:00 AM UTC",
+          "nextUpdateBy": "Wednesday, December 2, 2026, at 8:00 AM UTC",
           "feature": "Microsoft Intune",
           "isResolved": false,
           "posts": [
+            {
+              "createdAt": "2026-12-02T04:13:31.523Z",
+              "postType": "regular",
+              "content": "Title: Admins may be unable to create enrollment profiles for Android Open-Source Project (AOSP) devices in Microsoft Intune\r\n\r\nUser impact: Admins may be unable to create enrollment profiles for AOSP devices in Microsoft Intune.\r\n\r\nMore info: Impact occurs for user-based profiles and user-less profiles that are created with less than a 90-day duration, preventing device enrollment for affected profiles. Admins may encounter internal server errors when attempting to create the profiles.\r\n\r\nCurrent status: We've completed our re-deployment of the affected component throughout several portions of the impacted environment, and some users may already be seeing remediation. We're continuing to monitor the remaining stages of our deployment and our projections indicate it may complete, remediating impact for the remaining affected users, by our next update time.\r\n\r\nScope of impact: Any admin attempting to create enrollment profiles that are either user-based profiles or user-less profiles and have less than a 90-day duration for AOSP devices in Microsoft Intune may be affected. This section may be updated as our investigation continues.\r\n\r\nStart time: Friday, November 27, 2026, at 7:30 AM UTC\r\n\r\nRoot cause: A recent service change incorporated a new authentication component; however, the request flow responsible for facilitating the creation of AOSP enrollment profiles is using the legacy authentication component, which is causing impact.\r\n\r\nNext update by: Wednesday, December 2, 2026, at 8:00 AM UTC"
+            },
             {
               "createdAt": "2026-12-02T02:48:25.967Z",
               "postType": "regular",
