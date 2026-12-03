@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T22:12:16.148Z",
+  "lastUpdated": "2026-12-03T22:42:27.054Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -2192,42 +2192,6 @@
       "serviceName": "Exchange Online",
       "affectedServices": [
         "Exchange Online"
-      ]
-    },
-    {
-      "id": "OO1537414",
-      "title": "Some users may be unable to access Microsoft Word, PowerPoint, or Excel for the web",
-      "startTime": "2026-11-03T21:24:43.213Z",
-      "endTime": "2026-11-03T22:35:05.747Z",
-      "lastModified": "2026-11-03T22:57:04.623Z",
-      "status": "serviceRestored",
-      "severity": "incident",
-      "userImpact": "Users may have been unable to access Microsoft Word, PowerPoint, or Excel for the web.",
-      "scopeOfImpact": "Some users who attempted to access Microsoft Word, PowerPoint, or Excel for the web may have been impacted.\r\n\r\nStart time: Monday, November 2, 2026, at 11:26 PM UTC\r\n\r\nEnd time: Tuesday, November 3, 2026, at 9:31 PM UTC",
-      "rootCause": "A recent change intended to update the process by which access requests are routed introduced a header issue which resulted in the impact.\r\n\r\nNext steps: \n- We're reviewing our update standards to ensure similar issues are caught and addressed ahead of deployment to prevent similar issues from occurring.\r\n\r\nThis is the final update for the event.",
-      "nextUpdateBy": "",
-      "feature": "Word Online",
-      "isResolved": true,
-      "posts": [
-        {
-          "createdAt": "2026-11-03T22:52:08.637Z",
-          "postType": "regular",
-          "content": "Title: Some users may be unable to access Microsoft Word, PowerPoint, or Excel for the web\r\n\r\nUser impact: Users may have been unable to access Microsoft Word, PowerPoint, or Excel for the web.\r\n\r\nFinal status: We've identified a recent change intended to update the process by which access requests are routed introduced a header issue which resulted in the impact. We've reversed this change and, after monitoring service health telemetry, confirmed the failures associated with the issue have ceased and the impact is remediated.\r\n\r\nScope of impact: Some users who attempted to access Microsoft Word, PowerPoint, or Excel for the web may have been impacted.\r\n\r\nStart time: Monday, November 2, 2026, at 11:26 PM UTC\r\n\r\nEnd time: Tuesday, November 3, 2026, at 9:31 PM UTC\r\n\r\nRoot cause: A recent change intended to update the process by which access requests are routed introduced a header issue which resulted in the impact.\r\n\r\nNext steps: \n- We're reviewing our update standards to ensure similar issues are caught and addressed ahead of deployment to prevent similar issues from occurring.\r\n\r\nThis is the final update for the event."
-        },
-        {
-          "createdAt": "2026-11-03T21:59:03.803Z",
-          "postType": "regular",
-          "content": "Title: Some users may be unable to access Microsoft Word, PowerPoint, or Excel for the web\r\n\r\nUser impact: Users may be unable to access Microsoft Word, PowerPoint, or Excel for the web.\r\n\r\nCurrent status: We're reviewing service health telemetry, as well as recent changes, to identify the source of the impact and develop a mitigation strategy.\r\n\r\nScope of impact: Some users attempting to access Microsoft Word, PowerPoint, or Excel for the web may be impacted. This section may be updated as our investigation continues.\r\n\r\nNext update by: Tuesday, November 3, 2026, at 11:30 PM UTC"
-        },
-        {
-          "createdAt": "2026-11-03T21:34:27.41Z",
-          "postType": "regular",
-          "content": "Title: Some users may be unable to access Microsoft Word, PowerPoint, or Excel for the web\r\n\r\nUser impact: Users may be unable to access Microsoft Word, PowerPoint, or Excel for the web.\r\n\r\nCurrent status: We're investigating a potential issue with Microsoft 365 for the web and checking for impact to your organization. We'll provide an update within 30 minutes."
-        }
-      ],
-      "serviceName": "Microsoft 365 for the web",
-      "affectedServices": [
-        "Microsoft 365 for the web"
       ]
     }
   ]
