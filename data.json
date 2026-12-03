@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T03:35:32.719Z",
+  "lastUpdated": "2026-12-03T04:05:42.787Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -2280,52 +2280,6 @@
       "serviceName": "Microsoft Teams",
       "affectedServices": [
         "Microsoft Teams"
-      ]
-    },
-    {
-      "id": "SP1535405",
-      "title": "Admins couldn't download the Migration Manager agent from the SharePoint admin center",
-      "startTime": "2026-11-02T09:07:00Z",
-      "endTime": "2026-11-03T04:00:00Z",
-      "lastModified": "2026-11-03T13:17:54.02Z",
-      "status": "serviceRestored",
-      "severity": "advisory",
-      "userImpact": "Admins couldn't download the Migration Manager agent from the SharePoint admin center.",
-      "scopeOfImpact": "Your organization was affected by this event, and this issue prevented admins from downloading the Migration Manager agent.\r\n\r\nStart time: Monday, November 2, 2026, at 9:07 AM UTC\r\n\r\nEnd time: Tuesday, November 3, 2026, at 4:00 AM UTC",
-      "rootCause": "A storage account containing files required for application downloads was inadvertently disabled, which caused the removal of the files needed to execute the download and resulted in impact. \r\n\r\nNext steps: \n- We're reviewing our storage account file management procedures to help prevent similar problems in the future.\r\n\r\nThis is the final update for the event.",
-      "nextUpdateBy": "",
-      "feature": "SharePoint Online all features",
-      "isResolved": true,
-      "posts": [
-        {
-          "createdAt": "2026-11-03T13:17:29.147Z",
-          "postType": "regular",
-          "content": "Title: Admins couldn't download the Migration Manager agent from the SharePoint admin center\r\n\r\nUser impact: Admins couldn't download the Migration Manager agent from the SharePoint admin center.\r\n\r\nMore info: Admins received an error stating, \"The specified container does not exist.\"\r\n\r\nFinal status: We've identified that a storage account containing files required for application downloads was inadvertently disabled, which caused the removal of the files needed to execute the download and resulted in impact. We've restored the affected files and confirmed that users can successfully download the applications again. We’re also progressing a long-term solution to prevent similar impact from recurring.\r\n\r\nScope of impact: Your organization was affected by this event, and this issue prevented admins from downloading the Migration Manager agent.\r\n\r\nStart time: Monday, November 2, 2026, at 9:07 AM UTC\r\n\r\nEnd time: Tuesday, November 3, 2026, at 4:00 AM UTC\r\n\r\nRoot cause: A storage account containing files required for application downloads was inadvertently disabled, which caused the removal of the files needed to execute the download and resulted in impact. \r\n\r\nNext steps: \n- We're reviewing our storage account file management procedures to help prevent similar problems in the future.\r\n\r\nThis is the final update for the event."
-        },
-        {
-          "createdAt": "2026-11-03T01:18:50.45Z",
-          "postType": "regular",
-          "content": "Title: Admins can't download the Migration Manager agent from the SharePoint admin center\r\n\r\nUser impact: Admins can't download the Migration Manager agent from the SharePoint admin center.\r\n\r\nMore info: Admins receive an error stating, \"The specified container does not exist.\"\r\n\r\nCurrent status: We've identified a change to the SharePoint Online service that we believe is causing impact. We're in the process of rolling back this change and once complete, we'll validate whether it has had the desired effect of resolving impact.\r\n\r\nScope of impact: Your organization is affected by this event, and this issue prevents admins from downloading the Migration Manager agent. This section may be updated as our investigation continues.\r\n\r\nRoot cause: A recent change to the SharePoint Online service that supports the Migration Manager agent in the SharePoint Online admin center contains a code regression and is leading to impact.\r\n\r\nNext update by: Tuesday, November 3, 2026, at 2:00 PM UTC"
-        },
-        {
-          "createdAt": "2026-11-02T20:59:11.58Z",
-          "postType": "regular",
-          "content": "Title: Admins can't download the Migration Manager agent from the SharePoint admin center\r\n\r\nUser impact: Admins can't download the Migration Manager agent from the SharePoint admin center.\r\n\r\nMore info: Admins receive an error stating, \"The specified container does not exist.\"\r\n\r\nCurrent status: It's taking longer than expected to review the service telemetry and potential changes that may be contributing to this issue, but we're making progress as we strive to understand the root cause and devise a strategy that remediates impact.\r\n\r\nScope of impact: Your organization is affected by this event, and this issue prevents admins from downloading the Migration Manager agent. This section may be updated as our investigation continues. \r\n\r\nNext update by: Tuesday, November 3, 2026, at 2:30 AM UTC"
-        },
-        {
-          "createdAt": "2026-11-02T18:48:03.42Z",
-          "postType": "regular",
-          "content": "Title: Admins can't download the Migration Manager agent from the SharePoint admin center\r\n\r\nUser impact: Admins can't download the Migration Manager agent from the SharePoint admin center.\r\n\r\nMore info: Admins receive an error stating, \"The specified container does not exist.\"\r\n\r\nCurrent status: We're continuing to review the service telemetry and looking for potential changes that could be contributing to the issue to identify the root cause and a strategy that remediates impact.\r\n\r\nScope of impact: Your organization is affected by this event, and this issue prevents admins from downloading the Migration Manager agent.\r\n\r\nNext update by: Monday, November 2, 2026, at 9:00 PM UTC"
-        },
-        {
-          "createdAt": "2026-11-02T16:42:44.873Z",
-          "postType": "regular",
-          "content": "Title: Admins can't download the Migration Manager agent from the SharePoint admin center\r\n\r\nUser impact: Admins can't download the Migration Manager agent from the SharePoint admin center.\r\n\r\nMore info: Admins receive an error stating, \"The specified container does not exist.\"\r\n\r\nCurrent status: We're reviewing admin reports of impact and service telemetry for this functionality to gain a better understanding of what's leading to this behavior.\r\n\r\nScope of impact: Your organization is affected by this event, and this issue prevents admins from downloading the Migration Manager agent.\r\n\r\nNext update by: Monday, November 2, 2026, at 7:00 PM UTC"
-        }
-      ],
-      "serviceName": "SharePoint Online",
-      "affectedServices": [
-        "SharePoint Online"
       ]
     }
   ]
