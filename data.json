@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T00:04:15.397Z",
+  "lastUpdated": "2026-12-03T00:34:26.166Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -346,7 +346,7 @@
           "title": "Some users may see delays receiving policies, apps, and other changes on Windows devices enrolled in Microsoft Intune",
           "startTime": "2026-11-11T16:34:41Z",
           "endTime": null,
-          "lastModified": "2026-11-25T00:59:01.597Z",
+          "lastModified": "2026-12-03T00:00:47.01Z",
           "status": "serviceDegradation",
           "severity": "advisory",
           "userImpact": "Users may see delays receiving policies, apps, and other changes on Windows devices enrolled in Microsoft Intune.",
@@ -356,6 +356,11 @@
           "feature": "Microsoft Intune",
           "isResolved": false,
           "posts": [
+            {
+              "createdAt": "2026-12-03T00:00:47.01Z",
+              "postType": "regular",
+              "content": "Title: Some users may see delays receiving policies, apps, and other changes on Windows devices enrolled in Microsoft Intune\r\n\r\nUser impact: Users may see delays receiving policies, apps, and other changes on Windows devices enrolled in Microsoft Intune.\r\n\r\nMore info: A recent Windows security update, MSRC144654, can cause a single device check in to fail during installation. Affected devices receive pending changes at their next successful check in. Users can check in manually after the update finishes instead of waiting for the next scheduled check in.\r\n\r\nCurrent status: We're continuing to monitor our ongoing fix deployment, and our projections continue to indicate we're on track for remediation by our next scheduled update.\r\n\r\nScope of impact: Some users with Windows devices enrolled in Microsoft Intune may experience delays receiving policies, apps, and other changes while their devices install Windows security update MSRC144654. This information may be updated as our investigation continues.\r\n\r\nStart time: Wednesday, November 11, 2026, at 6:00 PM UTC\r\n\r\nRoot cause: A recent Windows security update, MSRC144654, can cause a single check in to fail during installation.\r\n\r\nNext update by: Wednesday, December 9, 2026, at 2:30 AM UTC"
+            },
             {
               "createdAt": "2026-11-25T00:57:18.967Z",
               "postType": "regular",
@@ -683,9 +688,9 @@
       "title": "Admins may be unable to create enrollment profiles for Android Open-Source Project (AOSP) devices in Microsoft Intune",
       "startTime": "2026-11-27T07:30:00Z",
       "endTime": "2026-12-02T06:40:53.99Z",
-      "lastModified": "2026-12-02T06:41:19.067Z",
+      "lastModified": "2026-12-03T00:23:15.733Z",
       "status": "serviceRestored",
-      "severity": "incident",
+      "severity": "advisory",
       "userImpact": "Admins may have been unable to create enrollment profiles for AOSP devices in Microsoft Intune.",
       "scopeOfImpact": "Any admin who attempted to create enrollment profiles that are either user-based profiles or user-less profiles and had less than a 90-day duration for AOSP devices in Microsoft Intune may have been affected.\r\n\r\nStart time: Friday, November 27, 2026, at 7:30 AM UTC\r\n\r\nEnd time: Wednesday, December 2, 2026, at 6:05 AM UTC",
       "rootCause": "A recent service change incorporated a new authentication component; however, the request flow responsible for facilitating the creation of AOSP enrollment profiles was using the legacy authentication component, which caused impact.\r\n\r\nNext steps: \n- We're investigating the recent service change to pinpoint why impact to the creation of enrollment profiles for AOSP devices in Microsoft Intune wasn't caught during the testing phase prior to deployment so that we can prevent similar impact in the future.\r\n\r\nThis is the final update for this event.",
