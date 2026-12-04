@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T18:49:07.511Z",
+  "lastUpdated": "2026-12-04T19:19:17.904Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -657,16 +657,21 @@
           "title": "Admins may see incomplete policy matches for some Communication Compliance classifiers in Microsoft Purview",
           "startTime": "2026-12-04T09:00:00Z",
           "endTime": null,
-          "lastModified": "2026-12-04T17:22:58.973Z",
+          "lastModified": "2026-12-04T19:01:56.933Z",
           "status": "serviceDegradation",
           "severity": "advisory",
           "userImpact": "Admins may see incomplete policy matches for some Communication Compliance classifiers in Microsoft Purview.",
           "scopeOfImpact": "Impact is specific to admins using certain Communication Compliance classifiers in Microsoft Purview, who may experience delayed policy matches.\r\n\r\nStart time: Friday, December 4, 2026, at 9:00 AM UTC",
           "rootCause": "",
-          "nextUpdateBy": "Friday, December 4, 2026, at 7:30 PM UTC",
+          "nextUpdateBy": "Friday, December 4, 2026, at 9:30 PM UTC",
           "feature": "General",
           "isResolved": false,
           "posts": [
+            {
+              "createdAt": "2026-12-04T19:01:56.933Z",
+              "postType": "regular",
+              "content": "Title: Admins may see incomplete policy matches for some Communication Compliance classifiers in Microsoft Purview\r\n\r\nUser impact: Admins may see incomplete policy matches for some Communication Compliance classifiers in Microsoft Purview.\r\n\r\nMore info: Admins and investigators using Communication Compliance in the Microsoft Purview portal may notice that policy hits for generative AI interactions are delayed in becoming available for review. This only applies to policies using the Prompt Shield, Protected Materials and Analyze Text classifiers.\r\n\r\nCurrent status: We've not observed meaningful recovery after our action to reverse the recent change we suspected was causing the increased traffic. We're now reviewing the specific app for which we're seeing the high traffic in an effort to identify any errors or failures which may be contributing to the issue or causing a high number of retries.\r\n\r\nScope of impact: Impact is specific to admins using certain Communication Compliance classifiers in Microsoft Purview, who may experience delayed policy matches.\r\n\r\nStart time: Friday, December 4, 2026, at 9:00 AM UTC\r\n\r\nNext update by: Friday, December 4, 2026, at 9:30 PM UTC"
+            },
             {
               "createdAt": "2026-12-04T17:22:58.973Z",
               "postType": "regular",
