@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T03:44:11.921Z",
+  "lastUpdated": "2026-12-04T04:14:21.268Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -2156,52 +2156,6 @@
       "serviceName": "Microsoft 365 suite",
       "affectedServices": [
         "Microsoft 365 suite"
-      ]
-    },
-    {
-      "id": "EX1537187",
-      "title": "On-premises users may see inconsistent results when viewing the hybrid free/busy information for Exchange Online users",
-      "startTime": "2026-10-26T19:41:00Z",
-      "endTime": "2026-11-04T04:02:05.81Z",
-      "lastModified": "2026-11-04T04:03:54.507Z",
-      "status": "serviceRestored",
-      "severity": "advisory",
-      "userImpact": "On-premises users saw inconsistent results when they viewed the hybrid free/busy information for Exchange Online users.",
-      "scopeOfImpact": "On-premises users who attempted to view hybrid free/busy information for Exchange Online users may have been impacted.\r\n\r\nStart time: Monday, October 26, 2026, at 7:41 PM UTC\r\n\r\nEnd time: Wednesday, November 4, 2026, at 1:00 AM UTC",
-      "rootCause": "A recent service change contained a code regression and was resulting in inconsistent results when users viewed the hybrid free/busy information for Exchange Online users.\r\n\r\nNext steps: - We’re continuing to analyze how the recent service change was applied to understand why the potential for impact wasn't caught during the update testing and validation phase. These actions will help us to clarify what actions we can take to ensure similar impact doesn't occur in the future and to continue our ongoing mission to improve the resilience of our service for all Exchange Online users.\r\n\r\nThis is the final update for the event.",
-      "nextUpdateBy": "",
-      "feature": "Reports of an Incident",
-      "isResolved": true,
-      "posts": [
-        {
-          "createdAt": "2026-11-04T04:03:44.013Z",
-          "postType": "regular",
-          "content": "Title: On-premises users may see inconsistent results when viewing the hybrid free/busy information for Exchange Online users\r\n\r\nUser impact: On-premises users saw inconsistent results when they viewed the hybrid free/busy information for Exchange Online users.\r\n\r\nMore info: While this issue was ongoing, users could have adjusted the hybrid default setting from \"LimitedDetails\" to \"AvailabilityOnly\" to avoid the impact. Alternatively, disabling the Organization Relationship feature would have also allowed users to avoid the impacted scenario.\r\n\r\nFinal status: Following the reversion of the offending change and confirmation from a subset of affected users, we’ve confirmed that impact has been remediated.\r\n\r\nScope of impact: On-premises users who attempted to view hybrid free/busy information for Exchange Online users may have been impacted.\r\n\r\nStart time: Monday, October 26, 2026, at 7:41 PM UTC\r\n\r\nEnd time: Wednesday, November 4, 2026, at 1:00 AM UTC\r\n\r\nRoot cause: A recent service change contained a code regression and was resulting in inconsistent results when users viewed the hybrid free/busy information for Exchange Online users.\r\n\r\nNext steps: - We’re continuing to analyze how the recent service change was applied to understand why the potential for impact wasn't caught during the update testing and validation phase. These actions will help us to clarify what actions we can take to ensure similar impact doesn't occur in the future and to continue our ongoing mission to improve the resilience of our service for all Exchange Online users.\r\n\r\nThis is the final update for the event."
-        },
-        {
-          "createdAt": "2026-11-04T01:32:22.98Z",
-          "postType": "regular",
-          "content": "Title: On-premises users may see inconsistent results when viewing the hybrid free/busy information for Exchange Online users\r\n\r\nUser impact: On-premises users may see inconsistent results when viewing the hybrid free/busy information for Exchange Online users.\r\n\r\nMore info: While we investigate this issue, we recommend adjusting the hybrid default setting from \"LimitedDetails\" to \"AvailabilityOnly\" to avoid the impact. Alternatively, disabling the Organization Relationship feature will also avoid the impact.\r\n\r\nCurrent status: Our review of recent service changes has led us to suspect that a recent service change contains a code regression and is resulting in impact. We’re in the process of reverting the potentially offending change and reaching out to a subset of affected users to validate whether additional mitigative actions will be required. \r\n\r\nScope of impact: On-premises users attempting to view hybrid free/busy information for Exchange Online users may be impacted. This section may be updated as our investigation continues.\r\n\r\nNext update by: Wednesday, November 4, 2026, at 5:00 AM UTC"
-        },
-        {
-          "createdAt": "2026-11-03T21:21:49.857Z",
-          "postType": "regular",
-          "content": "Title: On-premises users may see inconsistent results when viewing the hybrid free/busy information for Exchange Online users\r\n\r\nUser impact: On-premises users may see inconsistent results when viewing the hybrid free/busy information for Exchange Online users.\r\n\r\nMore info: While we investigate this issue, we recommend adjusting the hybrid default setting from \"LimitedDetails\" to \"AvailabilityOnly\" to avoid the impact. Alternatively, disabling the Organization Relationship feature will also avoid the impact.\r\n\r\nCurrent status: We're continuing our review of the event trace logs provided by a subset of affected users, as well as recent service changes, to determine the root cause and a strategy that remediates impact.\r\n\r\nScope of impact: On-premises users attempting to view hybrid free/busy information for Exchange Online users may be impacted. This section may be updated as our investigation continues.\r\n\r\nNext update by: Wednesday, November 4, 2026, at 2:00 AM UTC"
-        },
-        {
-          "createdAt": "2026-11-03T21:21:48.903Z",
-          "postType": "regular",
-          "content": "Title: On-premises users may see inconsistent results when viewing the hybrid free/busy information for Exchange Online users\r\n\r\nUser impact: On-premises users may see inconsistent results when viewing the hybrid free/busy information for Exchange Online users.\r\n\r\nMore info: While we investigate this issue, we recommend adjusting the hybrid default setting from \"LimitedDetails\" to \"AvailabilityOnly\" to avoid the impact. Alternatively, disabling the Organization Relationship feature will also avoid the impact.\r\n\r\nCurrent status: We're continuing our review of the event trace logs provided by a subset of affected users, as well as recent service changes, to determine the root cause and a strategy that remediates impact.\r\n\r\nScope of impact: On-premises users attempting to view hybrid free/busy information for Exchange Online users may be impacted. This section may be updated as our investigation continues.\r\n\r\nNext update by: Wednesday, November 4, 2026, at 2:00 AM UTC"
-        },
-        {
-          "createdAt": "2026-11-03T21:21:46.833Z",
-          "postType": "regular",
-          "content": "Title: On-premises users may see inconsistent results when viewing the hybrid free/busy information for Exchange Online users\r\n\r\nUser impact: On-premises users may see inconsistent results when viewing the hybrid free/busy information for Exchange Online users.\r\n\r\nMore info: While we investigate this issue, we recommend adjusting the hybrid default setting from \"LimitedDetails\" to \"AvailabilityOnly\" to avoid the impact. Alternatively, disabling the Organization Relationship feature will also avoid the impact.\r\n\r\nCurrent status: We're continuing our review of the event trace logs provided by a subset of affected users, as well as recent service changes, to determine the root cause and a strategy that remediates impact.\r\n\r\nScope of impact: On-premises users attempting to view hybrid free/busy information for Exchange Online users may be impacted. This section may be updated as our investigation continues.\r\n\r\nNext update by: Wednesday, November 4, 2026, at 2:00 AM UTC"
-        }
-      ],
-      "serviceName": "Exchange Online",
-      "affectedServices": [
-        "Exchange Online"
       ]
     }
   ]
