@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T19:19:17.904Z",
+  "lastUpdated": "2026-12-04T19:49:29.118Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -439,16 +439,21 @@
           "title": "Some users may be intermittently unable to join Microsoft Teams meetings through specific connection methods",
           "startTime": "2026-12-03T08:00:00Z",
           "endTime": null,
-          "lastModified": "2026-12-04T06:20:49.99Z",
+          "lastModified": "2026-12-04T19:15:00.53Z",
           "status": "serviceDegradation",
           "severity": "incident",
           "userImpact": "Users may be intermittently unable to join Microsoft Teams meetings through specific connection methods.",
-          "scopeOfImpact": "Some users trying to access Microsoft Teams meetings are affected. This section may be updated as our investigation continues.\r\n\r\nStart time: Thursday, December 3, 2026, at 8:00 AM UTC",
+          "scopeOfImpact": "Some users trying to access Microsoft Teams meetings are affected. This section may be updated as our investigation continues.",
           "rootCause": "A code issue introduced by a recent Microsoft Teams client update is resulting in intermittent impact.",
-          "nextUpdateBy": "Wednesday, December 9, 2026, at 3:00 AM UTC",
+          "nextUpdateBy": "Saturday, December 5, 2026, at 3:00 AM UTC",
           "feature": "Meetings",
           "isResolved": false,
           "posts": [
+            {
+              "createdAt": "2026-12-04T19:15:00.53Z",
+              "postType": "regular",
+              "content": "Title: Some users may be intermittently unable to join Microsoft Teams meetings through specific connection methods\r\n\r\nUser impact: Users may be intermittently unable to join Microsoft Teams meetings through specific connection methods.\r\n\r\nMore info: Specifically, users attempting to join Microsoft Teams through the Microsoft Teams desktop client or through their web browser may encounter intermittent failures. While we're focused on remediation, users encountering impact may need to start a new Teams meeting if their meeting isn't joinable.\r\n\r\nCurrent status: We've deployed our validated fix to the affected environment and we're monitoring its saturation. We'll aim to provide an updated timeline for its completion and full impact remediation by our next scheduled update.\r\n\r\nScope of impact: Some users trying to access Microsoft Teams meetings are affected. This section may be updated as our investigation continues.\r\n\r\nRoot cause: A code issue introduced by a recent Microsoft Teams client update is resulting in intermittent impact.\r\n\r\nNext update by: Saturday, December 5, 2026, at 3:00 AM UTC"
+            },
             {
               "createdAt": "2026-12-04T05:48:35.237Z",
               "postType": "regular",
