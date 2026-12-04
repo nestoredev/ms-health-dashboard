@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T23:42:47.609Z",
+  "lastUpdated": "2026-12-04T00:12:56.784Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -1256,16 +1256,21 @@
       "title": "Field Service mobile app users experience intermittent sign-in failures",
       "startTime": "2026-11-12T17:30:00Z",
       "endTime": "2026-11-13T12:30:00Z",
-      "lastModified": "2026-11-13T15:22:49.593Z",
-      "status": "serviceRestored",
+      "lastModified": "2026-12-03T23:44:56.157Z",
+      "status": "postIncidentReviewPublished",
       "severity": "advisory",
       "userImpact": "Field Service mobile app users experienced intermittent sign-in failures.",
       "scopeOfImpact": "",
-      "rootCause": "A dependency service responsible for authentication was unavailable. \n\nNext Steps: We’re reviewing our code for improved performance and potential automated recovery options to reduce or avoid similar issues in the future.",
+      "rootCause": "",
       "nextUpdateBy": "",
       "feature": "Field Services",
       "isResolved": true,
       "posts": [
+        {
+          "createdAt": "2026-12-03T23:44:36.96Z",
+          "postType": "regular",
+          "content": "A post-incident report has been published."
+        },
         {
           "createdAt": "2026-11-13T15:22:49.593Z",
           "postType": "regular",
@@ -1292,7 +1297,7 @@
       "title": "Power Apps mobile app users experience intermittent sign-in failures",
       "startTime": "2026-11-12T17:30:00Z",
       "endTime": "2026-11-13T12:30:00Z",
-      "lastModified": "2026-11-18T14:14:10.543Z",
+      "lastModified": "2026-12-03T23:55:02.783Z",
       "status": "postIncidentReviewPublished",
       "severity": "advisory",
       "userImpact": "Power Apps mobile app users experienced intermittent sign-in failures.",
@@ -1302,6 +1307,11 @@
       "feature": "Other",
       "isResolved": true,
       "posts": [
+        {
+          "createdAt": "2026-12-03T23:55:02.783Z",
+          "postType": "regular",
+          "content": "A post-incident report has been published."
+        },
         {
           "createdAt": "2026-11-18T14:14:10.543Z",
           "postType": "regular",
@@ -1321,11 +1331,6 @@
           "createdAt": "2026-11-13T08:54:58.623Z",
           "postType": "regular",
           "content": "Title: Power Apps mobile app users experience intermittent sign-in failures\n\nUser impact: Power Apps mobile app users experience intermittent sign-in failures.\n\nMore Info: Impact is limited to signing-in to new sessions and signing back in to a session after signing out. Users who are already signed are not affected until their cached tokens expire.\n\nUsers receive the error message \"No network connection. Please check your network settings and try again.\" upon failure.\n\nAs a workaround, we recommend that:\n• Use Power Apps in a web browser until this is mitigated.\n• Users who are still signed in shouldn't sign out, clear app data, or reinstall.\n\nCurrent Status: We are continuing to monitor diagnostics of the upstream service dependency for recovery as actions are being performed to mitigate the issue.\n\nNext Update: Friday, November 13, 2026, at 4:00 PM UTC"
-        },
-        {
-          "createdAt": "2026-11-13T06:07:06.053Z",
-          "postType": "regular",
-          "content": "Title: Power Apps mobile app users experience intermittent sign-in failures\n\nUser impact: Power Apps mobile app users experience intermittent sign-in failures.\n\nMore Info: Impact is limited to signing-in to new sessions and signing back in to a session after signing out. Users who are already signed are not affected until their cached tokens expire.\n\nUsers receive the error message \"No network connection. Please check your network settings and try again.\" upon failure.\n\nAs a workaround, we recommend that:\n• Use Power Apps in a web browser until this is mitigated.\n• Users who are still signed in shouldn't sign out, clear app data, or reinstall.\n\nCurrent Status: Our monitoring alerted us to an issue where Power Apps mobile app users experience intermittent sign-in failures. Our investigation identified that an internal upstream service dependency, Exchange, which supports the sign-in functionality, is experiencing a service outage. This service outage has caused sign-in requests to intermittently fail at the authorization step. We are monitoring service diagnostics for recovery as actions are performed to mitigate the service outage on Exchange.\n\nNext Update: Friday, November 13, 2026, at 9:00 AM UTC"
         }
       ],
       "serviceName": "Power Apps",
