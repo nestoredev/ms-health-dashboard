@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T15:17:58.337Z",
+  "lastUpdated": "2026-12-04T15:48:08.845Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -657,7 +657,7 @@
           "title": "Admins may see incomplete policy matches for some Communication Compliance classifiers in Microsoft Purview",
           "startTime": "2026-12-04T09:00:00Z",
           "endTime": null,
-          "lastModified": "2026-12-04T15:04:31.43Z",
+          "lastModified": "2026-12-04T15:13:51.063Z",
           "status": "serviceDegradation",
           "severity": "advisory",
           "userImpact": "Admins may see incomplete policy matches for some Communication Compliance classifiers in Microsoft Purview.",
@@ -757,43 +757,48 @@
     },
     {
       "service": "Microsoft 365 Copilot Chat",
-      "status": "serviceDegradation",
+      "status": "serviceOperational",
       "id": "CopilotChat",
-      "issues": [
-        {
-          "id": "CW1579105",
-          "title": "Some users may receive an error when submitting prompts in Microsoft 365 Copilot Chat and Cowork ",
-          "startTime": "2026-12-03T19:11:00Z",
-          "endTime": null,
-          "lastModified": "2026-12-04T13:20:22.433Z",
-          "status": "serviceDegradation",
-          "severity": "advisory",
-          "userImpact": "Users may receive an error when submitting prompts in Copilot Chat and Cowork.",
-          "scopeOfImpact": "Some users of Copilot Chat and Copilot Cowork may not receive generated responses to their prompts. This information may be updated as our investigation continues.",
-          "rootCause": "A recent configuration change, related to model traffic routing, is resulting in some backend services throttling and impact to user requests.",
-          "nextUpdateBy": "Friday, December 4, 2026, at 3:30 PM UTC",
-          "feature": "General",
-          "isResolved": false,
-          "posts": [
-            {
-              "createdAt": "2026-12-04T13:12:39.227Z",
-              "postType": "regular",
-              "content": "Title: Some users may receive an error when submitting prompts in Microsoft 365 Copilot Chat and Cowork\r\n\r\nUser impact: Users may receive an error when submitting prompts in Copilot Chat and Cowork.\r\n\r\nMore info: Affected users may receive the error message: “We’re currently experiencing high traffic. Please try again later.”\r\n\r\nCurrent status: We've determined that a recent configuration change, related to model traffic routing, aligns with the reports of impact starting. We're working to revert the change and will monitor service health to confirm that this resolves the impact.\r\n\r\nScope of impact: Some users of Copilot Chat and Copilot Cowork may not receive generated responses to their prompts. This information may be updated as our investigation continues.\r\n\r\nRoot cause: A recent configuration change, related to model traffic routing, is resulting in some backend services throttling and impact to user requests.\r\n\r\nNext update by: Friday, December 4, 2026, at 3:30 PM UTC"
-            },
-            {
-              "createdAt": "2026-12-04T11:26:11.397Z",
-              "postType": "regular",
-              "content": "Title: Some users may receive an error when submitting prompts in Microsoft 365 Copilot Chat and Cowork \r\n\r\nUser impact: Users may receive an error when submitting prompts in Copilot Chat and Cowork. \r\n\r\nMore info: Affected users may receive the error message: “We’re currently experiencing high traffic. Please try again later.” \r\n\r\nCurrent status: We're reviewing service monitoring telemetry to isolate the root cause and determine our next troubleshooting steps. \r\n\r\nScope of impact: Some users of Copilot Chat and Copilot Cowork may not receive generated responses to their prompts. This information may be updated as our investigation continues. \r\n\r\nNext update by: Friday, December 4, 2026, at 1:30 PM UTC"
-            }
-          ],
-          "affectedServices": [
-            "Microsoft 365 Copilot Chat"
-          ]
-        }
-      ]
+      "issues": []
     }
   ],
   "history": [
+    {
+      "id": "CW1579105",
+      "title": "Some users may have received an error when submitting prompts in Microsoft 365 Copilot Chat and Cowork",
+      "startTime": "2026-12-03T19:11:00Z",
+      "endTime": "2026-12-04T13:10:00Z",
+      "lastModified": "2026-12-04T15:21:24.657Z",
+      "status": "serviceRestored",
+      "severity": "advisory",
+      "userImpact": "Users may have received an error when submitting prompts in Copilot Chat and Cowork.",
+      "scopeOfImpact": "Some users of Copilot Chat and Copilot Cowork may not have received generated responses to their prompts.\r\n\r\nStart time: Thursday, December 3, 2026, at 7:11 PM UTC\r\n\r\nEnd time: Friday, December 4, 2026, at 1:10 PM UTC",
+      "rootCause": "A recent configuration change, related to model traffic routing, resulted in some backend services to throttle user requests. \r\n\r\nNext steps: \n- We’re reviewing our configuration change procedures to help prevent similar impact from occurring in the future. \r\n\r\nThis is the final update for this event.",
+      "nextUpdateBy": "",
+      "feature": "General",
+      "isResolved": true,
+      "posts": [
+        {
+          "createdAt": "2026-12-04T15:20:46.8Z",
+          "postType": "regular",
+          "content": "Title: Some users may have received an error when submitting prompts in Microsoft 365 Copilot Chat and Cowork\r\n\r\nUser impact: Users may have received an error when submitting prompts in Copilot Chat and Cowork.\r\n\r\nMore info: Affected users may have received the error message: “We’re currently experiencing high traffic. Please try again later.”\r\n\r\nFinal status: We’ve completed reverting the recent configuration change and, following a period of monitoring service telemetry, confirmed that performance has returned to normal levels. In addition, we've received confirmation from a number of affected users that impact has been remediated. \r\n\r\nScope of impact: Some users of Copilot Chat and Copilot Cowork may not have received generated responses to their prompts.\r\n\r\nStart time: Thursday, December 3, 2026, at 7:11 PM UTC\r\n\r\nEnd time: Friday, December 4, 2026, at 1:10 PM UTC\r\n\r\nRoot cause: A recent configuration change, related to model traffic routing, resulted in some backend services to throttle user requests. \r\n\r\nNext steps: \n- We’re reviewing our configuration change procedures to help prevent similar impact from occurring in the future. \r\n\r\nThis is the final update for this event."
+        },
+        {
+          "createdAt": "2026-12-04T13:12:39.227Z",
+          "postType": "regular",
+          "content": "Title: Some users may receive an error when submitting prompts in Microsoft 365 Copilot Chat and Cowork\r\n\r\nUser impact: Users may receive an error when submitting prompts in Copilot Chat and Cowork.\r\n\r\nMore info: Affected users may receive the error message: “We’re currently experiencing high traffic. Please try again later.”\r\n\r\nCurrent status: We've determined that a recent configuration change, related to model traffic routing, aligns with the reports of impact starting. We're working to revert the change and will monitor service health to confirm that this resolves the impact.\r\n\r\nScope of impact: Some users of Copilot Chat and Copilot Cowork may not receive generated responses to their prompts. This information may be updated as our investigation continues.\r\n\r\nRoot cause: A recent configuration change, related to model traffic routing, is resulting in some backend services throttling and impact to user requests.\r\n\r\nNext update by: Friday, December 4, 2026, at 3:30 PM UTC"
+        },
+        {
+          "createdAt": "2026-12-04T11:26:11.397Z",
+          "postType": "regular",
+          "content": "Title: Some users may receive an error when submitting prompts in Microsoft 365 Copilot Chat and Cowork \r\n\r\nUser impact: Users may receive an error when submitting prompts in Copilot Chat and Cowork. \r\n\r\nMore info: Affected users may receive the error message: “We’re currently experiencing high traffic. Please try again later.” \r\n\r\nCurrent status: We're reviewing service monitoring telemetry to isolate the root cause and determine our next troubleshooting steps. \r\n\r\nScope of impact: Some users of Copilot Chat and Copilot Cowork may not receive generated responses to their prompts. This information may be updated as our investigation continues. \r\n\r\nNext update by: Friday, December 4, 2026, at 1:30 PM UTC"
+        }
+      ],
+      "serviceName": "Microsoft 365 Copilot Chat",
+      "affectedServices": [
+        "Microsoft 365 Copilot Chat"
+      ]
+    },
     {
       "id": "IT1575659",
       "title": "Admins may be unable to create enrollment profiles for Android Open-Source Project (AOSP) devices in Microsoft Intune",
@@ -2160,52 +2165,6 @@
       "serviceName": "Microsoft 365 Copilot Chat",
       "affectedServices": [
         "Microsoft 365 Copilot Chat"
-      ]
-    },
-    {
-      "id": "TM1489031",
-      "title": "Users may see Microsoft Teams on the web displayed in English",
-      "startTime": "2026-09-28T19:30:00Z",
-      "endTime": "2026-11-04T15:29:00Z",
-      "lastModified": "2026-11-04T22:39:10.823Z",
-      "status": "serviceRestored",
-      "severity": "advisory",
-      "userImpact": "Users may have seen Microsoft Teams on the web displayed in English.",
-      "scopeOfImpact": "Any user may have seen Microsoft Teams on the web displayed in English when it wasn’t their preferred language.\r\n\r\nStart time: Monday, September 28, 2026, at 7:30 PM UTC\r\n\r\nEnd time: Wednesday, November 4, 2026, at 3:29 PM UTC",
-      "rootCause": "A redirection issue was incorrectly applying English language settings when users accessed Microsoft Teams on the web.\r\n\r\nNext steps: \n- We're reviewing the problematic redirection issue to determine how it was introduced into the service, so that we can prevent similar instances of impact from occurring in the future.\r\n\r\nThis is the final update for the event.",
-      "nextUpdateBy": "",
-      "feature": "General",
-      "isResolved": true,
-      "posts": [
-        {
-          "createdAt": "2026-11-04T22:31:36.167Z",
-          "postType": "regular",
-          "content": "Title: Users may see Microsoft Teams on the web displayed in English\r\n\r\nUser impact: Users may have seen Microsoft Teams on the web displayed in English.\r\n\r\nMore info: Impact may have affected any user that didn't have English set as their preferred language.\r\n\r\nFinal status: We've completed the deployment of our fix and confirmed through monitoring service health telemetry that the impact has been remediated.\r\n\r\nScope of impact: Any user may have seen Microsoft Teams on the web displayed in English when it wasn’t their preferred language.\r\n\r\nStart time: Monday, September 28, 2026, at 7:30 PM UTC\r\n\r\nEnd time: Wednesday, November 4, 2026, at 3:29 PM UTC\r\n\r\nRoot cause: A redirection issue was incorrectly applying English language settings when users accessed Microsoft Teams on the web.\r\n\r\nNext steps: \n- We're reviewing the problematic redirection issue to determine how it was introduced into the service, so that we can prevent similar instances of impact from occurring in the future.\r\n\r\nThis is the final update for the event."
-        },
-        {
-          "createdAt": "2026-10-28T21:58:11.063Z",
-          "postType": "regular",
-          "content": "Title: Users may see Microsoft Teams on the web displayed in English\r\n\r\nUser impact: Users may see Microsoft Teams on the web displayed in English.\r\n\r\nMore info: Impact may affect any user that doesn't have English set as their preferred language.\r\n\r\nCurrent status: After verifying that expediting our solution wouldn't be viable in this situation, we're monitoring our fix deployment. We'll provide an estimated timeline for the completion of the deployment and the remediation of the impact once it has become available. \r\n\r\nScope of impact: Any user may see Microsoft Teams on the web displayed in English when it isn’t their preferred language. This information may be updated as our investigation continues.\r\n\r\nStart time: Monday, September 28, 2026, at 7:30 PM UTC\r\n\r\nRoot cause: A redirection issue is incorrectly applying English language settings when users access Microsoft Teams on the web.\r\n\r\nNext update by: Wednesday, November 4, 2026, at 11:00 PM UTC"
-        },
-        {
-          "createdAt": "2026-10-23T21:02:43.733Z",
-          "postType": "regular",
-          "content": "Title: Users may see Microsoft Teams on the web displayed in English\r\n\r\nUser impact: Users may see Microsoft Teams on the web displayed in English.\r\n\r\nMore info: Impact may affect any user that doesn't have English set as their preferred language.\r\n\r\nCurrent status: We've begun deployment and are monitoring its progress while we consider possible options to expedite its completion. We'll provide an updated deployment timeline if one becomes available.\r\n\r\nScope of impact: Any user may see Microsoft Teams on the web displayed in English when it isn’t their preferred language. This information may be updated as our investigation continues.\r\n\r\nEstimated time to resolve: Thursday, November 5, 2026\r\n\r\nRoot cause: A redirection issue is incorrectly applying English language settings when users access Microsoft Teams on the web.\r\n\r\nNext update by: Wednesday, October 28, 2026, at 11:00 PM UTC"
-        },
-        {
-          "createdAt": "2026-10-19T21:55:19.167Z",
-          "postType": "regular",
-          "content": "Title: Users may see Microsoft Teams on the web displayed in English\r\n\r\nUser impact: Users may see Microsoft Teams on the web displayed in English.\r\n\r\nMore info: Impact may affect any user that doesn't have English set as their preferred language.\r\n\r\nCurrent status: We're completing final validations of the efficacy of our fix, after which we'll begin deployment and continually monitor the progress. We currently estimate that it will complete deployment on Thursday, November 5, 2026. \r\n\r\nScope of impact: Any user may see Microsoft Teams on the web displayed in English when it isn’t their preferred language. This information may be updated as our investigation continues.\r\n\r\nEstimated time to resolve: Thursday, November 5, 2026\r\n\r\nRoot cause: A redirection issue is incorrectly applying English language settings when users access Microsoft Teams on the web.\r\n\r\nNext update by: Friday, October 23, 2026, at 10:00 PM UTC"
-        },
-        {
-          "createdAt": "2026-10-16T05:56:33.537Z",
-          "postType": "regular",
-          "content": "Title: Users may see Microsoft Teams on the web displayed in English\r\n\r\nUser impact: Users may see Microsoft Teams on the web displayed in English.\r\n\r\nMore info: Impact may affect any user that doesn't have English set as their preferred language.\r\n\r\nCurrent status: We're continuing to prepare our fix for full deployment and our current projections indicate that the issue may be remediated by early to mid-November, 2026.\r\n\r\nScope of impact: Any user may see Microsoft Teams on the web displayed in English when it isn’t their preferred language. This information may be updated as our investigation continues.\r\n\r\nNext update by: Monday, October 19, 2026, at 10:00 PM UTC"
-        }
-      ],
-      "serviceName": "Microsoft Teams",
-      "affectedServices": [
-        "Microsoft Teams"
       ]
     }
   ]
