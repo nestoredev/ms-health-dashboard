@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T12:47:08.486Z",
+  "lastUpdated": "2026-12-04T13:17:19.162Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -729,7 +729,33 @@
       "service": "Microsoft 365 Copilot Chat",
       "status": "serviceDegradation",
       "id": "CopilotChat",
-      "issues": []
+      "issues": [
+        {
+          "id": "CW1579105",
+          "title": "Some users may receive an error when submitting prompts in Microsoft 365 Copilot and Cowork ",
+          "startTime": "2026-12-04T11:23:43.653Z",
+          "endTime": null,
+          "lastModified": "2026-12-04T12:40:57.983Z",
+          "status": "serviceDegradation",
+          "severity": "advisory",
+          "userImpact": "Users may receive an error when submitting prompts in Microsoft 365 Copilot and Cowork.",
+          "scopeOfImpact": "Some users of Copilot Chat and Copilot Cowork may not receive generated responses to their prompts. This information may be updated as our investigation continues.",
+          "rootCause": "",
+          "nextUpdateBy": "Friday, December 4, 2026, at 1:30 PM UTC",
+          "feature": "General",
+          "isResolved": false,
+          "posts": [
+            {
+              "createdAt": "2026-12-04T11:26:11.397Z",
+              "postType": "regular",
+              "content": "Title: Some users may receive an error when submitting prompts in Microsoft 365 Copilot Chat and Cowork \r\n\r\nUser impact: Users may receive an error when submitting prompts in Copilot Chat and Cowork. \r\n\r\nMore info: Affected users may receive the error message: “We’re currently experiencing high traffic. Please try again later.” \r\n\r\nCurrent status: We're reviewing service monitoring telemetry to isolate the root cause and determine our next troubleshooting steps. \r\n\r\nScope of impact: Some users of Copilot Chat and Copilot Cowork may not receive generated responses to their prompts. This information may be updated as our investigation continues. \r\n\r\nNext update by: Friday, December 4, 2026, at 1:30 PM UTC"
+            }
+          ],
+          "affectedServices": [
+            "Microsoft 365 Copilot Chat"
+          ]
+        }
+      ]
     }
   ],
   "history": [
