@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T13:17:19.162Z",
+  "lastUpdated": "2026-12-04T13:47:28.395Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -732,19 +732,24 @@
       "issues": [
         {
           "id": "CW1579105",
-          "title": "Some users may receive an error when submitting prompts in Microsoft 365 Copilot and Cowork ",
-          "startTime": "2026-12-04T11:23:43.653Z",
+          "title": "Some users may receive an error when submitting prompts in Microsoft 365 Copilot Chat and Cowork ",
+          "startTime": "2026-12-03T19:11:00Z",
           "endTime": null,
-          "lastModified": "2026-12-04T12:40:57.983Z",
+          "lastModified": "2026-12-04T13:20:22.433Z",
           "status": "serviceDegradation",
           "severity": "advisory",
-          "userImpact": "Users may receive an error when submitting prompts in Microsoft 365 Copilot and Cowork.",
+          "userImpact": "Users may receive an error when submitting prompts in Copilot Chat and Cowork.",
           "scopeOfImpact": "Some users of Copilot Chat and Copilot Cowork may not receive generated responses to their prompts. This information may be updated as our investigation continues.",
-          "rootCause": "",
-          "nextUpdateBy": "Friday, December 4, 2026, at 1:30 PM UTC",
+          "rootCause": "A recent configuration change, related to model traffic routing, is resulting in some backend services throttling and impact to user requests.",
+          "nextUpdateBy": "Friday, December 4, 2026, at 3:30 PM UTC",
           "feature": "General",
           "isResolved": false,
           "posts": [
+            {
+              "createdAt": "2026-12-04T13:12:39.227Z",
+              "postType": "regular",
+              "content": "Title: Some users may receive an error when submitting prompts in Microsoft 365 Copilot Chat and Cowork\r\n\r\nUser impact: Users may receive an error when submitting prompts in Copilot Chat and Cowork.\r\n\r\nMore info: Affected users may receive the error message: “We’re currently experiencing high traffic. Please try again later.”\r\n\r\nCurrent status: We've determined that a recent configuration change, related to model traffic routing, aligns with the reports of impact starting. We're working to revert the change and will monitor service health to confirm that this resolves the impact.\r\n\r\nScope of impact: Some users of Copilot Chat and Copilot Cowork may not receive generated responses to their prompts. This information may be updated as our investigation continues.\r\n\r\nRoot cause: A recent configuration change, related to model traffic routing, is resulting in some backend services throttling and impact to user requests.\r\n\r\nNext update by: Friday, December 4, 2026, at 3:30 PM UTC"
+            },
             {
               "createdAt": "2026-12-04T11:26:11.397Z",
               "postType": "regular",
