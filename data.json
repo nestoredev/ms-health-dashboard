@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T17:42:23.341Z",
+  "lastUpdated": "2026-12-07T18:12:35.767Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -409,16 +409,21 @@
           "title": "Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams",
           "startTime": "2026-12-02T20:12:32.003Z",
           "endTime": null,
-          "lastModified": "2026-12-04T21:40:17.463Z",
+          "lastModified": "2026-12-07T17:42:31.4Z",
           "status": "serviceDegradation",
           "severity": "advisory",
           "userImpact": "Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams.",
-          "scopeOfImpact": "Any user attempting to add internal contacts to their speed dial or People app in Microsoft Teams may be impacted.",
+          "scopeOfImpact": "Any user attempting to add internal contacts to their speed dial or People app in Microsoft Teams may be impacted.\r\n\r\nEstimated time to resolve: Friday, December 11, 2026",
           "rootCause": "A recent fix for an unrelated issue modified the URLs for requests to add internal contacts to their speed dial or People app in Microsoft Teams so that they are too long for the Microsoft Teams client to utilize, resulting in impact.",
-          "nextUpdateBy": "Monday, December 7, 2026, at 7:00 PM UTC",
+          "nextUpdateBy": "Tuesday, December 8, 2026, at 11:30 AM UTC",
           "feature": "General",
           "isResolved": false,
           "posts": [
+            {
+              "createdAt": "2026-12-07T17:42:31.4Z",
+              "postType": "regular",
+              "content": "Title: Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams\r\n\r\nUser impact: Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams.\r\n\r\nCurrent status: The deployment of our fix to translate the URLs into a more manageable size for the client is still ongoing, and we'll provide an updated timeline for its completion as one becomes available.\r\n\r\nScope of impact: Any user attempting to add internal contacts to their speed dial or People app in Microsoft Teams may be impacted.\r\n\r\nEstimated time to resolve: Friday, December 11, 2026\r\n\r\nRoot cause: A recent fix for an unrelated issue modified the URLs for requests to add internal contacts to their speed dial or People app in Microsoft Teams so that they are too long for the Microsoft Teams client to utilize, resulting in impact.\r\n\r\nNext update by: Tuesday, December 8, 2026, at 11:30 AM UTC"
+            },
             {
               "createdAt": "2026-12-02T20:59:20.023Z",
               "postType": "regular",
