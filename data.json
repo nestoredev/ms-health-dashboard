@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T22:13:56.808Z",
+  "lastUpdated": "2026-12-07T22:44:06.604Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -341,6 +341,31 @@
       "status": "serviceDegradation",
       "id": "Intune",
       "issues": [
+        {
+          "id": "IT1583188",
+          "title": "Users' Microsoft Intune Mobile Application Management (MAM) apps may crash if launched on Android 18 Beta 1 devices",
+          "startTime": "2026-12-07T22:37:55.447Z",
+          "endTime": null,
+          "lastModified": "2026-12-07T22:38:56.227Z",
+          "status": "investigating",
+          "severity": "advisory",
+          "userImpact": "Users' Microsoft Intune MAM apps may crash if launched on Android 18 Beta 1 devices.",
+          "scopeOfImpact": "",
+          "rootCause": "",
+          "nextUpdateBy": "",
+          "feature": "Microsoft Intune",
+          "isResolved": false,
+          "posts": [
+            {
+              "createdAt": "2026-12-07T22:38:56.227Z",
+              "postType": "regular",
+              "content": "Title: Users' Microsoft Intune Mobile Application Management (MAM) apps may crash if launched on Android 18 Beta 1 devices\r\n\r\nUser impact: Users' Microsoft Intune MAM apps may crash if launched on Android 18 Beta 1 devices.\r\n\r\nCurrent status: We’re investigating a potential issue in which users' Microsoft Intune MAM apps may crash if launched on Android 18 Beta 1 devices. We're checking for impact to your organization and will provide an update in 30 minutes."
+            }
+          ],
+          "affectedServices": [
+            "Microsoft Intune"
+          ]
+        },
         {
           "id": "IT1549049",
           "title": "Some users may see delays receiving policies, apps, and other changes on Windows devices enrolled in Microsoft Intune",
