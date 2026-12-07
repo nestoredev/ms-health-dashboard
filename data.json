@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T18:12:35.767Z",
+  "lastUpdated": "2026-12-07T18:42:46.463Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -204,6 +204,33 @@
           ]
         },
         {
+          "id": "MO1583035",
+          "title": "Some users may see a delete option for SharePoint Online folders connected to new Microsoft Teams standard channels ",
+          "startTime": "2026-12-07T18:07:39.383Z",
+          "endTime": null,
+          "lastModified": "2026-12-07T18:22:41.313Z",
+          "status": "investigating",
+          "severity": "advisory",
+          "userImpact": "Users may see a delete option for SharePoint Online folders connected to new Microsoft Teams standard channels. ",
+          "scopeOfImpact": "",
+          "rootCause": "",
+          "nextUpdateBy": "",
+          "feature": "Access",
+          "isResolved": false,
+          "posts": [
+            {
+              "createdAt": "2026-12-07T18:19:02.953Z",
+              "postType": "regular",
+              "content": "Title: Some users may see a delete option for SharePoint Online folders connected to new Microsoft Teams standard\r\n\r\nUser impact: Users may see a delete option for SharePoint Online folders connected to new Microsoft Teams standard\r\n\r\nMore info: This issue only impacts SharePoint Online folders connected to Microsoft Teams standard channels that have been created since December 3, 2026. This option shouldn't be available to users and deleting the folder will remove access for all users. The folders can be recovered through the Recycle Bin.\r\n\r\nCurrent status: We're investigating a potential issue with folder protection settings for SharePoint Online folders made through newly created Microsoft Teams channels and checking for impact to your organization. We'll provide an update within 30 minutes."
+            }
+          ],
+          "affectedServices": [
+            "Microsoft 365 suite",
+            "SharePoint Online",
+            "Microsoft Teams"
+          ]
+        },
+        {
           "id": "MO1447619",
           "title": "Users may have been unable to sign into the OneNote Web Clipper",
           "startTime": "2026-07-24T08:06:00Z",
@@ -302,9 +329,37 @@
     },
     {
       "service": "SharePoint Online",
-      "status": "serviceOperational",
+      "status": "investigating",
       "id": "SharePoint",
-      "issues": []
+      "issues": [
+        {
+          "id": "MO1583035",
+          "title": "Some users may see a delete option for SharePoint Online folders connected to new Microsoft Teams standard channels ",
+          "startTime": "2026-12-07T18:07:39.383Z",
+          "endTime": null,
+          "lastModified": "2026-12-07T18:22:41.313Z",
+          "status": "investigating",
+          "severity": "advisory",
+          "userImpact": "Users may see a delete option for SharePoint Online folders connected to new Microsoft Teams standard channels. ",
+          "scopeOfImpact": "",
+          "rootCause": "",
+          "nextUpdateBy": "",
+          "feature": "Access",
+          "isResolved": false,
+          "posts": [
+            {
+              "createdAt": "2026-12-07T18:19:02.953Z",
+              "postType": "regular",
+              "content": "Title: Some users may see a delete option for SharePoint Online folders connected to new Microsoft Teams standard\r\n\r\nUser impact: Users may see a delete option for SharePoint Online folders connected to new Microsoft Teams standard\r\n\r\nMore info: This issue only impacts SharePoint Online folders connected to Microsoft Teams standard channels that have been created since December 3, 2026. This option shouldn't be available to users and deleting the folder will remove access for all users. The folders can be recovered through the Recycle Bin.\r\n\r\nCurrent status: We're investigating a potential issue with folder protection settings for SharePoint Online folders made through newly created Microsoft Teams channels and checking for impact to your organization. We'll provide an update within 30 minutes."
+            }
+          ],
+          "affectedServices": [
+            "Microsoft 365 suite",
+            "SharePoint Online",
+            "Microsoft Teams"
+          ]
+        }
+      ]
     },
     {
       "service": "Dynamics 365 Apps",
@@ -533,6 +588,33 @@
           "affectedServices": [
             "Exchange Online",
             "Microsoft 365 suite",
+            "Microsoft Teams"
+          ]
+        },
+        {
+          "id": "MO1583035",
+          "title": "Some users may see a delete option for SharePoint Online folders connected to new Microsoft Teams standard channels ",
+          "startTime": "2026-12-07T18:07:39.383Z",
+          "endTime": null,
+          "lastModified": "2026-12-07T18:22:41.313Z",
+          "status": "investigating",
+          "severity": "advisory",
+          "userImpact": "Users may see a delete option for SharePoint Online folders connected to new Microsoft Teams standard channels. ",
+          "scopeOfImpact": "",
+          "rootCause": "",
+          "nextUpdateBy": "",
+          "feature": "Access",
+          "isResolved": false,
+          "posts": [
+            {
+              "createdAt": "2026-12-07T18:19:02.953Z",
+              "postType": "regular",
+              "content": "Title: Some users may see a delete option for SharePoint Online folders connected to new Microsoft Teams standard\r\n\r\nUser impact: Users may see a delete option for SharePoint Online folders connected to new Microsoft Teams standard\r\n\r\nMore info: This issue only impacts SharePoint Online folders connected to Microsoft Teams standard channels that have been created since December 3, 2026. This option shouldn't be available to users and deleting the folder will remove access for all users. The folders can be recovered through the Recycle Bin.\r\n\r\nCurrent status: We're investigating a potential issue with folder protection settings for SharePoint Online folders made through newly created Microsoft Teams channels and checking for impact to your organization. We'll provide an update within 30 minutes."
+            }
+          ],
+          "affectedServices": [
+            "Microsoft 365 suite",
+            "SharePoint Online",
             "Microsoft Teams"
           ]
         }
