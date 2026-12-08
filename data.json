@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T20:52:03.314Z",
+  "lastUpdated": "2026-12-08T21:22:13.402Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -558,18 +558,23 @@
         {
           "id": "OP1579886",
           "title": "Some users' devices may have received Microsoft 365 apps updates beyond the designated version 2608",
-          "startTime": "2026-12-04T23:15:04.937Z",
+          "startTime": "2026-10-13T00:00:00Z",
           "endTime": null,
-          "lastModified": "2026-12-04T23:16:38.203Z",
+          "lastModified": "2026-12-08T21:07:34.797Z",
           "status": "serviceDegradation",
           "severity": "advisory",
           "userImpact": "Users' devices may have received Microsoft 365 apps updates beyond the designated version 2608.",
-          "scopeOfImpact": "Some users who have recently updated the Microsoft 365 apps version on their Windows 10, Windows Server 2019, or Windows Server 2022 devices may be impacted.",
+          "scopeOfImpact": "Some users who have recently updated the Microsoft 365 apps version on their Windows 10, Windows Server 2019, or Windows Server 2022 devices may be impacted.\r\n\r\nStart time: Tuesday, October 13, 2026, at 12:00 AM UTC",
           "rootCause": "A rule intended to prevent Windows 10, Windows Server 2019, and Windows Server 2022 devices from updating past the supported Microsoft 365 apps version 2608 wasn't properly implemented, resulting in devices updating beyond version 2608, which may cause performance and reliability issues.",
-          "nextUpdateBy": "Tuesday, December 8, 2026, at 11:00 PM UTC",
+          "nextUpdateBy": "Wednesday, December 9, 2026, at 11:00 PM UTC",
           "feature": "Multiple Applications",
           "isResolved": false,
           "posts": [
+            {
+              "createdAt": "2026-12-08T21:07:22.433Z",
+              "postType": "regular",
+              "content": "Title: Some users' devices may have received Microsoft 365 apps updates beyond the designated version 2608\r\n\r\nUser impact: Users' devices may have received Microsoft 365 apps updates beyond the designated version 2608.\r\n\r\nMore info: This event specifically impacts some Windows 10, Windows Server 2019, and Windows Server 2022 devices that updated Microsoft 365 apps beyond version 2608, and receive updates through the following management tools:\n\n- Cloud update\n- Microsoft Intune\n- Windows Autopatch\n- Group Policy\n- Third party, scripts, or unmanaged and using the Office Content Delivery Network (CDN)\r\n\r\nCurrent status: We've initiated a rollback for all affected devices that were updated beyond version 2608. We aim to provide a timeline to completion as soon as possible and once completed, affected users will be prompted with an Office 365 update that will roll their device back to the intended version 2608.\r\n\r\nScope of impact: Some users who have recently updated the Microsoft 365 apps version on their Windows 10, Windows Server 2019, or Windows Server 2022 devices may be impacted.\r\n\r\nStart time: Tuesday, October 13, 2026, at 12:00 AM UTC\r\n\r\nRoot cause: A rule intended to prevent Windows 10, Windows Server 2019, and Windows Server 2022 devices from updating past the supported Microsoft 365 apps version 2608 wasn't properly implemented, resulting in devices updating beyond version 2608, which may cause performance and reliability issues.\r\n\r\nNext update by: Wednesday, December 9, 2026, at 11:00 PM UTC"
+            },
             {
               "createdAt": "2026-12-04T23:16:38.203Z",
               "postType": "regular",
