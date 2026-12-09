@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T18:29:16.877Z",
+  "lastUpdated": "2026-12-09T18:59:27.461Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -309,36 +309,6 @@
       "status": "serviceDegradation",
       "id": "microsoftteams",
       "issues": [
-        {
-          "id": "TM1585662",
-          "title": "Some users may experience delays when creating Teams using any Microsoft Teams connection method",
-          "startTime": "2026-12-09T17:02:46.443Z",
-          "endTime": null,
-          "lastModified": "2026-12-09T17:31:53.093Z",
-          "status": "serviceDegradation",
-          "severity": "advisory",
-          "userImpact": "Users may experience delays when creating Teams using any Microsoft Teams connection method.",
-          "scopeOfImpact": "Any users in the North America region creating Teams within Microsoft Teams may be affected.",
-          "rootCause": "",
-          "nextUpdateBy": "Wednesday, December 9, 2026, at 7:00 PM UTC",
-          "feature": "Teams and Channels",
-          "isResolved": false,
-          "posts": [
-            {
-              "createdAt": "2026-12-09T17:31:22.503Z",
-              "postType": "regular",
-              "content": "Title: Some users may experience delays when creating Teams using any Microsoft Teams connection method\r\n\r\nUser impact: Users may experience delays when creating Teams using any Microsoft Teams connection method.\r\n\r\nCurrent status: Our monitoring has identified an increase in errors with the Team creation workflows. We're reviewing service telemetry to assist in isolating the underlying cause of impact and developing a remediation strategy.\r\n\r\nScope of impact: Any users in the North America region creating Teams within Microsoft Teams may be affected. \r\n\r\nNext update by: Wednesday, December 9, 2026, at 7:00 PM UTC"
-            },
-            {
-              "createdAt": "2026-12-09T17:08:36.413Z",
-              "postType": "regular",
-              "content": "Title: Some users may experience delays when creating Teams using any Microsoft Teams connection method\r\n\r\nUser impact: Users may experience delays when creating Teams using any Microsoft Teams connection method.\r\n\r\nCurrent status: We're investigating a potential issue with Microsoft Teams and checking for impact to your organization. We'll provide an update within 30 minutes."
-            }
-          ],
-          "affectedServices": [
-            "Microsoft Teams"
-          ]
-        },
         {
           "id": "TM1577123",
           "title": "Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams",
