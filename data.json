@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T10:56:50.178Z",
+  "lastUpdated": "2026-12-09T11:26:59.497Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -2076,37 +2076,6 @@
       "serviceName": "Microsoft 365 suite",
       "affectedServices": [
         "Microsoft 365 suite"
-      ]
-    },
-    {
-      "id": "EX1545193",
-      "title": "Some users may be intermittently unable to send email messages to Outlook.com, Hotmail.com, or Live.com email addresses",
-      "startTime": "2026-11-06T18:00:00Z",
-      "endTime": "2026-11-09T11:02:00Z",
-      "lastModified": "2026-11-10T05:38:11.793Z",
-      "status": "serviceRestored",
-      "severity": "incident",
-      "userImpact": "Users may have been unable to send email messages to Outlook.com, Hotmail.com, or Live.com email addresses.",
-      "scopeOfImpact": "Some users may have intermittently been unable to send email messages to Outlook, Hotmail, and Live email accounts.\r\n\r\nStart time: Friday, November 6, 2026, at 6:00 PM UTC\r\n\r\nEnd time: Monday, November 9, 2026, at 11:02 AM UTC",
-      "rootCause": "A recent update to the spam enforcement rules caused email messages to be incorrectly marked and blocked, which led to impact.\r\n\r\nNext steps: \n- We're reviewing our update procedures and improving our mail detection logic to lower the false positive rate and ensure that legitimate email messages aren’t inaccurately blocked.\r\n\r\nThis is the final update for the event.",
-      "nextUpdateBy": "",
-      "feature": "Mailflow - delayed sending to Internet",
-      "isResolved": true,
-      "posts": [
-        {
-          "createdAt": "2026-11-10T05:36:27.317Z",
-          "postType": "regular",
-          "content": "Title: Some users may be intermittently unable to send email messages to Outlook.com, Hotmail.com, or Live.com email addresses\r\n\r\nUser impact: Users may have been unable to send email messages to Outlook.com, Hotmail.com, or Live.com email addresses.\r\n\r\nMore info: Users may have received a Non-Delivery Report (NDR) reporting 550 5.7.1 or 550 5.7.23 due to Service Provider Foundation (SPF) violation.\r\n\r\nFinal status: We've investigated the provided logs and our service health telemetry, and identified a recent update to the spam enforcement rules caused email messages to be incorrectly marked and blocked, which led to impact. We've fully rolled back this update and confirmed that mail flow has been restored and impact is resolved.\r\n\r\nScope of impact: Some users may have intermittently been unable to send email messages to Outlook, Hotmail, and Live email accounts.\r\n\r\nStart time: Friday, November 6, 2026, at 6:00 PM UTC\r\n\r\nEnd time: Monday, November 9, 2026, at 11:02 AM UTC\r\n\r\nRoot cause: A recent update to the spam enforcement rules caused email messages to be incorrectly marked and blocked, which led to impact.\r\n\r\nNext steps: \n- We're reviewing our update procedures and improving our mail detection logic to lower the false positive rate and ensure that legitimate email messages aren’t inaccurately blocked.\r\n\r\nThis is the final update for the event."
-        },
-        {
-          "createdAt": "2026-11-09T05:24:35.96Z",
-          "postType": "regular",
-          "content": "Title: Some users may be intermittently unable to send email messages to Outlook.com, Hotmail.com, or Live.com email addresses\n\r\n\r\nUser impact: Users may be intermittently unable to send email messages to Outlook.com, Hotmail.com, or Live.com email addresses.\n\r\n\r\nMore info: Users may receive a Non-Delivery Report (NDR) reporting 550 5.7.1 or 550 5.7.23 due to Service Provider Foundation (SPF) violation.\r\n\r\nCurrent status: We've received reports indicating that some users may be unable to send email messages to Outlook.com, Hotmail.com or Live.com email addresses. We're requesting that affected users reach out to their support representatives and provide fresh Network Message IDs, fresh logs, and examples of impact users are facing in .eml format. These logs will aid in the root cause investigation into why impact persists, so we can identify a remediation plan.\r\n\r\nScope of impact: Some users may be intermittently unable to send email messages to Outlook, Hotmail, and Live email accounts. \n\r\n\r\nNext update by: Wednesday, November 11, 2026, at 7:00 AM UTC"
-        }
-      ],
-      "serviceName": "Exchange Online",
-      "affectedServices": [
-        "Exchange Online"
       ]
     }
   ]
