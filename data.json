@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T16:06:24.856Z",
+  "lastUpdated": "2026-12-10T16:36:35.617Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -8,13 +8,13 @@
       "issues": [
         {
           "id": "EX1586904",
-          "title": "Some users may experience issues accessing Outlook or sending and receiving email messages",
+          "title": "Some users may be unable to access Outlook or send and receive Exchange Online email messages",
           "startTime": "2026-12-10T15:47:04.107Z",
           "endTime": null,
-          "lastModified": "2026-12-10T15:50:01.76Z",
-          "status": "investigating",
+          "lastModified": "2026-12-10T16:19:38.21Z",
+          "status": "serviceDegradation",
           "severity": "advisory",
-          "userImpact": "Users may experience issues accessing Outlook or sending and receiving email messages.",
+          "userImpact": "Users may be unable to access Outlook or send and receive Exchange Online email messages.",
           "scopeOfImpact": "Some users in the North America region attempting to access Outlook or send and receive email messages via the application may be impacted.",
           "rootCause": "",
           "nextUpdateBy": "Thursday, December 10, 2026, at 6:00 PM UTC",
@@ -522,16 +522,26 @@
           "title": "Admins may see incomplete policy matches for some Communication Compliance classifiers in Microsoft Purview",
           "startTime": "2026-12-04T09:00:00Z",
           "endTime": null,
-          "lastModified": "2026-12-04T21:32:15.913Z",
+          "lastModified": "2026-12-10T16:26:28.537Z",
           "status": "serviceDegradation",
           "severity": "advisory",
           "userImpact": "Admins may see incomplete policy matches for some Communication Compliance classifiers in Microsoft Purview.",
           "scopeOfImpact": "Impact is specific to admins using certain Communication Compliance classifiers in Microsoft Purview, who may experience delayed policy matches.\r\n\r\nStart time: Friday, December 4, 2026, at 9:00 AM UTC",
           "rootCause": "An unexpected increase in authentication requests from a downstream service is resulting in delayed policy hits for the affected GenAI Communication Compliance classifiers.",
-          "nextUpdateBy": "Thursday, December 10, 2026, at 6:00 PM UTC",
+          "nextUpdateBy": "Tuesday, December 15, 2026, at 6:00 PM UTC",
           "feature": "General",
           "isResolved": false,
           "posts": [
+            {
+              "createdAt": "2026-12-10T16:26:28.537Z",
+              "postType": "regular",
+              "content": "Title: Admins may see incomplete policy matches for some Communication Compliance classifiers in Microsoft Purview\r\n\r\nUser impact: Admins may see incomplete policy matches for some Communication Compliance classifiers in Microsoft Purview.\r\n\r\nMore info: Admins and investigators using Communication Compliance in the Microsoft Purview portal may notice that policy hits for generative AI interactions are delayed in becoming available for review. This only applies to policies using the Prompt Shield, Protected Materials and Analyze Text classifiers.\r\n\r\nCurrent status: We're progressing with our processing of affected workloads from the impact time window and have determined that the large amount of accumulated data will take some time to complete. We've processed approximately 20 percent of the affected data, and our workload processing timeline estimates that our remaining processing will have completed by our next scheduled communication update. \r\n\r\nScope of impact: Impact is specific to admins using certain Communication Compliance classifiers in Microsoft Purview, who may experience delayed policy matches.\r\n\r\nStart time: Friday, December 4, 2026, at 9:00 AM UTC\r\n\r\nRoot cause: An unexpected increase in authentication requests from a downstream service is resulting in delayed policy hits for the affected GenAI Communication Compliance classifiers.\r\n\r\nNext update by: Tuesday, December 15, 2026, at 6:00 PM UTC"
+            },
+            {
+              "createdAt": "2026-12-10T16:26:22.433Z",
+              "postType": "regular",
+              "content": "Title: Admins may see incomplete policy matches for some Communication Compliance classifiers in Microsoft Purview\r\n\r\nUser impact: Admins may see incomplete policy matches for some Communication Compliance classifiers in Microsoft Purview.\r\n\r\nMore info: Admins and investigators using Communication Compliance in the Microsoft Purview portal may notice that policy hits for generative AI interactions are delayed in becoming available for review. This only applies to policies using the Prompt Shield, Protected Materials and Analyze Text classifiers.\r\n\r\nCurrent status: We're progressing with our processing of affected workloads from the impact time window and have determined that the large amount of accumulated data will take some time to complete. We've processed approximately 20 percent of the affected data, and our workload processing timeline estimates that our remaining processing will have completed by our next scheduled communication update. \r\n\r\nScope of impact: Impact is specific to admins using certain Communication Compliance classifiers in Microsoft Purview, who may experience delayed policy matches.\r\n\r\nStart time: Friday, December 4, 2026, at 9:00 AM UTC\r\n\r\nRoot cause: An unexpected increase in authentication requests from a downstream service is resulting in delayed policy hits for the affected GenAI Communication Compliance classifiers.\r\n\r\nNext update by: Tuesday, December 15, 2026, at 6:00 PM UTC"
+            },
             {
               "createdAt": "2026-12-04T21:26:42.82Z",
               "postType": "regular",
