@@ -1,11 +1,36 @@
 {
-  "lastUpdated": "2026-12-10T15:36:14.119Z",
+  "lastUpdated": "2026-12-10T16:06:24.856Z",
   "services": [
     {
       "service": "Exchange Online",
       "status": "serviceDegradation",
       "id": "Exchange",
       "issues": [
+        {
+          "id": "EX1586904",
+          "title": "Some users may experience issues accessing Outlook or sending and receiving email messages",
+          "startTime": "2026-12-10T15:47:04.107Z",
+          "endTime": null,
+          "lastModified": "2026-12-10T15:50:01.76Z",
+          "status": "investigating",
+          "severity": "advisory",
+          "userImpact": "Users may experience issues accessing Outlook or sending and receiving email messages.",
+          "scopeOfImpact": "Some users in the North America region attempting to access Outlook or send and receive email messages via the application may be impacted.",
+          "rootCause": "",
+          "nextUpdateBy": "Thursday, December 10, 2026, at 6:00 PM UTC",
+          "feature": "All clients",
+          "isResolved": false,
+          "posts": [
+            {
+              "createdAt": "2026-12-10T15:50:01.76Z",
+              "postType": "regular",
+              "content": "Title: Some users may experience issues accessing Outlook or sending and receiving email messages\r\n\r\nUser impact: Users may experience issues accessing Outlook or sending and receiving email messages.\r\n\r\nMore info: Affected users may be unable to sign in to Outlook or send and receive email messages.\r\n\r\nCurrent status: We've received reports indicating issues with accessing Outlook and sending or receiving email messages. We're reviewing service monitoring telemetry to isolate the root cause and validate the scope of the issue.\r\n\r\nScope of impact: Some users in the North America region attempting to access Outlook or send and receive email messages via the application may be impacted.\r\n\r\nNext update by: Thursday, December 10, 2026, at 6:00 PM UTC"
+            }
+          ],
+          "affectedServices": [
+            "Exchange Online"
+          ]
+        },
         {
           "id": "MO1557494",
           "title": "Some users may be unable to view organization information in multiple Microsoft 365 services",
