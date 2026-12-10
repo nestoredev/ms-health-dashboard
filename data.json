@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T01:31:40.472Z",
+  "lastUpdated": "2026-12-10T02:01:49.770Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -210,16 +210,21 @@
           "title": "Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites",
           "startTime": "2026-12-09T13:20:20.683Z",
           "endTime": null,
-          "lastModified": "2026-12-09T22:51:29.61Z",
+          "lastModified": "2026-12-10T01:28:26.003Z",
           "status": "serviceDegradation",
           "severity": "advisory",
           "userImpact": "Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites.",
           "scopeOfImpact": "Users attempting to render content editor webpart with custom JavaScript in Classic SharePoint Online sites may be impacted. This section may be updated as our investigation continues.",
-          "rootCause": "",
-          "nextUpdateBy": "Thursday, December 10, 2026, at 1:00 AM UTC",
+          "rootCause": "A recent update to the Content Editor Web Part to improve service stability within the editor caused an issue in which some scripts referenced through linked files may no longer run as expected.",
+          "nextUpdateBy": "Thursday, December 10, 2026, at 3:30 AM UTC",
           "feature": "Access Services",
           "isResolved": false,
           "posts": [
+            {
+              "createdAt": "2026-12-10T01:28:26.003Z",
+              "postType": "regular",
+              "content": "Title: Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites\r\n\r\nUser impact: Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites.\r\n\r\nCurrent status: We’ve determined that a recent update to the Content Editor Web Part to improve service stability within the editor caused an issue in which some scripts referenced through linked files may no longer run as expected. The page may still open, but features that depend on those scripts may stop working. We’re working with affected users to test potential workarounds to avoid this issue as we develop a more permanent solution.\r\n\r\nScope of impact: Users attempting to render content editor webpart with custom JavaScript in Classic SharePoint Online sites may be impacted. This section may be updated as our investigation continues.\r\n\r\nRoot cause: A recent update to the Content Editor Web Part to improve service stability within the editor caused an issue in which some scripts referenced through linked files may no longer run as expected.\r\n\r\nNext update by: Thursday, December 10, 2026, at 3:30 AM UTC"
+            },
             {
               "createdAt": "2026-12-09T22:51:29.61Z",
               "postType": "regular",
