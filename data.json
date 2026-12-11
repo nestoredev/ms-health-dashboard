@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T19:15:03.499Z",
+  "lastUpdated": "2026-12-11T19:45:12.185Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -170,16 +170,21 @@
           "title": "Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites",
           "startTime": "2026-12-09T13:20:20.683Z",
           "endTime": null,
-          "lastModified": "2026-12-11T01:04:11.903Z",
+          "lastModified": "2026-12-11T19:14:57.993Z",
           "status": "serviceDegradation",
           "severity": "advisory",
           "userImpact": "Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites.",
-          "scopeOfImpact": "Users attempting to render content editor webpart with custom JavaScript in Classic SharePoint Online sites may be impacted. This section may be updated as our investigation continues.",
-          "rootCause": "A recent update to the Content Editor Web Part to improve service stability within the editor caused an issue in which some scripts referenced through linked files may no longer run as expected.",
-          "nextUpdateBy": "Friday, December 11, 2026, at 8:00 PM UTC",
+          "scopeOfImpact": "Users attempting to render content editor webpart with custom JavaScript in Classic SharePoint Online sites may be impacted. The majority of organizations are not affected by this issue.",
+          "rootCause": "A security update to the Content Editor Web caused an issue with SharePoint Classic sites in which some scripts referenced through linked files may no longer run as expected.",
+          "nextUpdateBy": "Thursday, December 17, 2026, at 8:00 PM UTC",
           "feature": "Access Services",
           "isResolved": false,
           "posts": [
+            {
+              "createdAt": "2026-12-11T19:10:30.177Z",
+              "postType": "regular",
+              "content": "Title: Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites\r\n\r\nUser impact: Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites.\r\n\r\nCurrent status: To provide some more further clarity on the issue, we made a security change to the Content Editor Web Part to help prevent scripts in a linked file from running in a visitor’s browser unless the file is trusted for that purpose. However, this protection can affect existing custom SharePoint classic customizations in a way that the page may still open, but features that rely on those scripts may stop working.\n\nAs this was a security change, we’re unable to revert to the previous state, and remediating this problem will require admins within the customer-managed environment to take action to change the customizations in a way that aligns with the new service protection requirements. We apologize for the disruption, and we’re working on a Message Center communication with detailed guidance for organizations to take.\r\n\r\nScope of impact: Users attempting to render content editor webpart with custom JavaScript in Classic SharePoint Online sites may be impacted. The majority of organizations are not affected by this issue.\r\n\r\nRoot cause: A security update to the Content Editor Web caused an issue with SharePoint Classic sites in which some scripts referenced through linked files may no longer run as expected.\r\n\r\nNext update by: Thursday, December 17, 2026, at 8:00 PM UTC"
+            },
             {
               "createdAt": "2026-12-11T01:04:11.903Z",
               "postType": "regular",
@@ -1891,42 +1896,6 @@
           "createdAt": "2026-11-12T01:57:30.457Z",
           "postType": "regular",
           "content": "Title: Users may be unable to install applications on Windows devices through Microsoft Intune\r\n\r\nUser impact: Users may have been unable to install applications on Windows devices through Microsoft Intune.\r\n\r\nFinal status: We've been alerted by our automated monitoring system to an issue in which users in Central US may have been unable to install applications on Windows devices through Microsoft Intune. We've identified that a gateway configuration change caused this impact. We've reverted this configuration change to remediate impact and confirmed with our service health telemetry that this issue has been resolved. \r\n\r\nScope of impact: Users in Central US who attempted to install applications on Windows devices through Microsoft Intune may have been impacted by this event.\r\n\r\nStart time: Wednesday, November 11, 2026, at 8:12 PM UTC\r\n\r\nEnd time: Wednesday, November 11, 2026, at 8:57 PM UTC\r\n\r\nRoot cause: A gateway configuration change caused this impact.\r\n\r\nNext steps: \n- We're investigating the impacting gateway configuration change to better understand what it was intended to do and why impact wasn't caught prior to deployment so that we can prevent impact to installing applications on Windows devices through Microsoft Intune in the future. \r\n\r\nThis is the final update for the event."
-        }
-      ],
-      "serviceName": "Microsoft Intune",
-      "affectedServices": [
-        "Microsoft Intune"
-      ]
-    },
-    {
-      "id": "IT1549289",
-      "title": "Users may experience delays installing Volume Purchase Program (VPP) apps in Microsoft Intune for iOS and Mac",
-      "startTime": "2026-11-11T08:00:00Z",
-      "endTime": "2026-11-11T19:30:00Z",
-      "lastModified": "2026-11-12T19:20:00.283Z",
-      "status": "serviceRestored",
-      "severity": "advisory",
-      "userImpact": "Users may have experienced delays installing VPP apps in Microsoft Intune for iOS and Mac.",
-      "scopeOfImpact": "This event may have impacted any user installing VPP apps in Microsoft Intune for iOS and Mac. \r\n\r\nStart time: Wednesday, November 11, 2026, at 8:00 AM UTC\r\n\r\nEnd time: Wednesday, November 11, 2026, at 7:30 PM UTC",
-      "rootCause": "A recent third-party change was resulting in this impact.\r\n\r\nNext steps: \n- We're working with the third-party provider to understand what pre-deployment processes can be implemented to avoid their changes to cause impact to VPP apps in the future.\r\n\r\nThis is the final update for the event.",
-      "nextUpdateBy": "",
-      "feature": "Microsoft Intune",
-      "isResolved": true,
-      "posts": [
-        {
-          "createdAt": "2026-11-12T19:15:53.093Z",
-          "postType": "regular",
-          "content": "Title: Users may experience delays installing Volume Purchase Program (VPP) apps in Microsoft Intune for iOS and Mac\r\n\r\nUser impact: Users may have experienced delays installing VPP apps in Microsoft Intune for iOS and Mac.\r\n\r\nMore info: Users may have seen delays in installing VPP apps of up to eight hours.\r\n\r\nFinal status: The third-party provided have deployed their fix, and we've confirmed through monitoring service health telemetry that the impact has been remediated.\r\n\r\nScope of impact: This event may have impacted any user installing VPP apps in Microsoft Intune for iOS and Mac. \r\n\r\nStart time: Wednesday, November 11, 2026, at 8:00 AM UTC\r\n\r\nEnd time: Wednesday, November 11, 2026, at 7:30 PM UTC\r\n\r\nRoot cause: A recent third-party change was resulting in this impact.\r\n\r\nNext steps: \n- We're working with the third-party provider to understand what pre-deployment processes can be implemented to avoid their changes to cause impact to VPP apps in the future.\r\n\r\nThis is the final update for the event."
-        },
-        {
-          "createdAt": "2026-11-11T19:25:00.403Z",
-          "postType": "regular",
-          "content": "Title: Users may experience delays installing Volume Purchase Program (VPP) apps in Microsoft Intune for iOS and Mac\n\nUser impact: Users may experience delays installing VPP apps in Microsoft Intune for iOS and Mac.\n\nMore info: Users may see delays in installing VPP apps of up to eight hours.\n\nCurrent status: We've isolated a recent third-party change, which is resulting in this impact. We're working closely with the third-party to expedite a resolution and will provide an updated remediation timeline as soon as one becomes available.\n\nScope of impact: This event may impact ay user installing VPP apps in Microsoft Intune for iOS and Mac. This information may be updated as our investigation continues.\n\nStart time: Wednesday, November 11, 2026, at 8:00 AM UTC\n\nRoot cause: A recent third-party change is resulting in this impact.\n\nNext update by: Thursday, November 12, 2026, at 8:30 PM UTC"
-        },
-        {
-          "createdAt": "2026-11-11T18:57:55.26Z",
-          "postType": "regular",
-          "content": "Title: Users may experience delays installing Volume Purchase Program (VPP) apps in Microsoft Intune for iOS and Mac\r\n\r\nUser impact: Users may experience delays installing VPP apps in Microsoft Intune for iOS and Mac.\r\n\r\nCurrent status: We're investigating a potential issue with Microsoft Intune and checking for impact to your organization. We'll provide an update within 30 minutes."
         }
       ],
       "serviceName": "Microsoft Intune",
