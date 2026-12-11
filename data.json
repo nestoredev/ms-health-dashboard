@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T01:09:21.907Z",
+  "lastUpdated": "2026-12-11T01:39:31.934Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -145,7 +145,7 @@
           "title": "Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites",
           "startTime": "2026-12-09T13:20:20.683Z",
           "endTime": null,
-          "lastModified": "2026-12-10T18:51:03.09Z",
+          "lastModified": "2026-12-11T01:04:11.903Z",
           "status": "serviceDegradation",
           "severity": "advisory",
           "userImpact": "Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites.",
@@ -155,6 +155,11 @@
           "feature": "Access Services",
           "isResolved": false,
           "posts": [
+            {
+              "createdAt": "2026-12-11T01:04:11.903Z",
+              "postType": "regular",
+              "content": "Title: Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites\r\n\r\nUser impact: Users may be unable to render content editor webpart with custom JavaScript in Classic SharePoint Online sites.\r\n\r\nCurrent status: We're continuing to test with a subset of affected users to develop a set of short-term remediation steps as we continue to work towards creating a permanent solution. If we're able to confirm the efficacy of our short-term solution, we'll provide a set of steps for impacted users may be able to take for expedited remediation as they become available.\r\n\r\nScope of impact: Users attempting to render content editor webpart with custom JavaScript in Classic SharePoint Online sites may be impacted. This section may be updated as our investigation continues.\r\n\r\nRoot cause: A recent update to the Content Editor Web Part to improve service stability within the editor caused an issue in which some scripts referenced through linked files may no longer run as expected.\r\n\r\nNext update by: Friday, December 11, 2026, at 8:00 PM UTC"
+            },
             {
               "createdAt": "2026-12-10T18:51:03.09Z",
               "postType": "regular",
@@ -242,16 +247,21 @@
           "title": "Users may be unable to see the Microsoft Intune company portal in the Microsoft Store",
           "startTime": "2026-12-10T16:35:00Z",
           "endTime": null,
-          "lastModified": "2026-12-11T00:26:24.03Z",
+          "lastModified": "2026-12-11T01:19:11.593Z",
           "status": "serviceDegradation",
           "severity": "advisory",
           "userImpact": "Users may be unable to see the Microsoft Intune company portal in the Microsoft Store.",
-          "scopeOfImpact": "This issue may affect any user attempting to download the Microsoft Intune company portal from the Microsoft Store.\r\n\r\nStart time: Thursday, December 10, 2026, at 4:35 PM UTC",
+          "scopeOfImpact": "This issue may affect any user attempting to download the Microsoft Intune company portal from the Microsoft Store. This section may be updated as our investigation continues.\r\n\r\nStart time: Thursday, December 10, 2026, at 4:35 PM UTC",
           "rootCause": "A recent change incorrectly caused the Microsoft Intune company portal to be unavailable in the Microsoft Store.",
-          "nextUpdateBy": "Friday, December 11, 2026, at 2:30 AM UTC",
+          "nextUpdateBy": "Friday, December 11, 2026, at 6:30 PM UTC",
           "feature": "Microsoft Intune",
           "isResolved": false,
           "posts": [
+            {
+              "createdAt": "2026-12-11T01:19:11.593Z",
+              "postType": "regular",
+              "content": "Title: Users may be unable to see the Microsoft Intune company portal in the Microsoft Store\r\n\r\nUser impact: Users may be unable to see the Microsoft Intune company portal in the Microsoft Store.\r\n\r\nMore info: To get the latest version that doesn't contain the issue and to be able to see the Microsoft Intune company portal in the Microsoft Store, users can uninstall version 11.2.2099.0 from affected devices, then redeploy the Company Portal. If users already have a required assignment for Company Portal in Intune, it should reinstall the app automatically.\r\n\r\nCurrent status: We've completed the revert of the recent update version 11.2.2099.0 which caused the Microsoft Intune company portal to be unavailable in the Microsoft Store. The current Windows version now available in the Microsoft store is version 11.2.2044.0. This version doesn't contain the issue that caused the company portal to be unavailable; however, it also doesn't support the newly released desktop onboarding experience. Additional steps have been included above in the More Info section to outline how to uninstall the affected version and get the latest version from the store. We're now working on validating a new version that will both fix the company portal unavailability issue as well as support the newly released desktop onboarding experience. \r\n\r\nScope of impact: This issue may affect any user attempting to download the Microsoft Intune company portal from the Microsoft Store. This section may be updated as our investigation continues.\r\n\r\nStart time: Thursday, December 10, 2026, at 4:35 PM UTC\r\n\r\nRoot cause: A recent change incorrectly caused the Microsoft Intune company portal to be unavailable in the Microsoft Store.\r\n\r\nNext update by: Friday, December 11, 2026, at 6:30 PM UTC"
+            },
             {
               "createdAt": "2026-12-10T22:25:16.467Z",
               "postType": "regular",
