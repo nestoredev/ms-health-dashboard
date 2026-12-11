@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T12:12:46.523Z",
+  "lastUpdated": "2026-12-11T12:42:55.673Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -355,16 +355,21 @@
           "title": "Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs",
           "startTime": "2026-12-11T11:05:49Z",
           "endTime": null,
-          "lastModified": "2026-12-11T11:44:21.373Z",
+          "lastModified": "2026-12-11T12:27:41.44Z",
           "status": "serviceDegradation",
           "severity": "incident",
           "userImpact": "Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs.",
-          "scopeOfImpact": "Some users located in Europe, North America, and Asia Pacific who are attempting to retrieve presence information through Microsoft Graph APIs may be intermittently impacted.",
-          "rootCause": "",
-          "nextUpdateBy": "Friday, December 11, 2026, at 1:00 PM UTC",
+          "scopeOfImpact": "Some users located in Europe, North America, and Asia Pacific who are attempting to retrieve presence information through Microsoft Graph APIs may be intermittently impacted.\r\n\r\nStart time: Thursday, December 10, 2026, at 2:30 AM UTC",
+          "rootCause": "A configuration deployment is causing authentication token signature validation failures, which is preventing some applications from successfully retrieving user presence information through Microsoft Graph APIs.",
+          "nextUpdateBy": "Friday, December 11, 2026, at 5:30 PM UTC",
           "feature": "Presence",
           "isResolved": false,
           "posts": [
+            {
+              "createdAt": "2026-12-11T12:27:17.613Z",
+              "postType": "regular",
+              "content": "Title: Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs\r\n\r\nUser impact: Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs.\r\n\r\nMore info: Affected requests may fail when apps attempt to retrieve users' availability and presence information. Repeated attempts haven't consistently succeeded.\r\n\r\nCurrent status: We’ve identified that a configuration deployment is causing authentication failures when applications attempt to retrieve presence information through Microsoft Graph APIs. We’ve reverted the affected configuration and completed an additional deployment to extend the mitigation across affected environments. We’re seeing a steady reduction in errors, although some requests continue to fail while previously issued authentication information expires. We’re monitoring these remaining failures to confirm that the mitigation is effective and determine when expected service functionality has been restored.\r\n\r\nScope of impact: Some users located in Europe, North America, and Asia Pacific who are attempting to retrieve presence information through Microsoft Graph APIs may be intermittently impacted.\r\n\r\nStart time: Thursday, December 10, 2026, at 2:30 AM UTC\r\n\r\nRoot cause: A configuration deployment is causing authentication token signature validation failures, which is preventing some applications from successfully retrieving user presence information through Microsoft Graph APIs.\r\n\r\nNext update by: Friday, December 11, 2026, at 5:30 PM UTC"
+            },
             {
               "createdAt": "2026-12-11T11:13:27.22Z",
               "postType": "regular",
