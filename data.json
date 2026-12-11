@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T11:12:26.410Z",
+  "lastUpdated": "2026-12-11T11:42:35.654Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -344,6 +344,31 @@
               "createdAt": "2026-12-02T20:16:18.627Z",
               "postType": "regular",
               "content": "Title: Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams\r\n\r\nUser impact: Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams.\r\n\r\nCurrent status: We're investigating a potential issue with Microsoft Teams and checking for impact to your organization. We'll provide an update within 30 minutes."
+            }
+          ],
+          "affectedServices": [
+            "Microsoft Teams"
+          ]
+        },
+        {
+          "id": "TM1587951",
+          "title": "Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs",
+          "startTime": "2026-12-11T11:05:49.91Z",
+          "endTime": null,
+          "lastModified": "2026-12-11T11:13:27.22Z",
+          "status": "serviceDegradation",
+          "severity": "advisory",
+          "userImpact": "Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs.",
+          "scopeOfImpact": "Some users located in Europe, North America, and Asia Pacific who are attempting to retrieve presence information through Microsoft Graph APIs may be intermittently impacted.",
+          "rootCause": "",
+          "nextUpdateBy": "Friday, December 11, 2026, at 1:00 PM UTC",
+          "feature": "Presence",
+          "isResolved": false,
+          "posts": [
+            {
+              "createdAt": "2026-12-11T11:13:27.22Z",
+              "postType": "regular",
+              "content": "Title: Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs\r\n\r\nUser impact: Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs.\r\n\r\nMore info: Affected requests may fail when apps attempt to retrieve users' availability and presence information. Repeated attempts haven't consistently succeeded.\r\n\r\nCurrent status: We’re investigating an issue affecting requests to retrieve presence information through Microsoft Graph APIs. We’re reviewing available diagnostic information to determine the cause of these failures and identify the appropriate mitigation. We’re also assessing the extent of the impact across affected organizations and regions.\r\n\r\nScope of impact: Some users located in Europe, North America, and Asia Pacific who are attempting to retrieve presence information through Microsoft Graph APIs may be intermittently impacted.\r\n\r\nNext update by: Friday, December 11, 2026, at 1:00 PM UTC"
             }
           ],
           "affectedServices": [
