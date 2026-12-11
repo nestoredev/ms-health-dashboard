@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T03:40:09.364Z",
+  "lastUpdated": "2026-12-11T04:10:18.537Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -77,29 +77,24 @@
       "id": "OSDPPlatform",
       "issues": [
         {
-          "id": "MO1587483",
+          "id": "MO1587500",
           "title": "Some users may be unable to sign in using Windows Hello after installing a December Windows update",
-          "startTime": "2026-12-11T02:51:24.013Z",
+          "startTime": "2026-11-19T18:00:00Z",
           "endTime": null,
-          "lastModified": "2026-12-11T03:30:13.523Z",
-          "status": "investigating",
+          "lastModified": "2026-12-11T03:45:42.16Z",
+          "status": "serviceDegradation",
           "severity": "advisory",
           "userImpact": "Users may be unable to sign in using Windows Hello after installing a December Windows update.",
-          "scopeOfImpact": "This issue may impact any users on Microsoft Intune-managed devices running Windows 11 with the latest Windows Security update KB5135566.\r\n\r\nStart time: Thursday, November 19, 2026, at 6:00 PM UTC",
+          "scopeOfImpact": "This issue may impact any users on Microsoft Intune-managed devices running Windows 11 with the latest Windows Security update KB5135566 with the Intune policy \"EnableESSwithSupportedPeripherals.\"\r\n\r\nStart time: Thursday, November 19, 2026, at 6:00 PM UTC",
           "rootCause": "A recent update to Windows Enhanced Sign-in Security (ESS) requirements is resulting sign-ins on some previously supported biometric devices not working.",
           "nextUpdateBy": "Friday, December 11, 2026, at 8:30 PM UTC",
-          "feature": "Access",
+          "feature": "Company or User Administration",
           "isResolved": false,
           "posts": [
             {
-              "createdAt": "2026-12-11T03:24:43.713Z",
+              "createdAt": "2026-12-11T03:45:42.16Z",
               "postType": "regular",
-              "content": "Title: Some users may be unable to sign in using Windows Hello after installing a December Windows update\r\n\r\nUser impact: Users may be unable to sign in using Windows Hello after installing a December Windows update.\r\n\r\nMore info: This issue is specific to users on Microsoft Intune-managed devices running Windows 11 with the latest Windows Security update KB5135566.\r\n\r\nCurrent status: We've identified that a recent update to Windows Enhanced Sign-in Security (ESS) requirements has resulted in some previously supported devices not allowing users to sign in using facial recognition or fingerprint sign-in. As we work to create a fix for this issue, we're validating a potential workaround with a portion of impacted users.\r\n\r\nScope of impact: This issue may impact any users on Microsoft Intune-managed devices running Windows 11 with the latest Windows Security update KB5135566.\r\n\r\nStart time: Thursday, November 19, 2026, at 6:00 PM UTC\r\n\r\nRoot cause: A recent update to Windows Enhanced Sign-in Security (ESS) requirements is resulting sign-ins on some previously supported biometric devices not working.\r\n\r\nNext update by: Friday, December 11, 2026, at 8:30 PM UTC"
-            },
-            {
-              "createdAt": "2026-12-11T03:10:52.4Z",
-              "postType": "regular",
-              "content": "Title: Some users may be unable to sign in using Windows Hello after installing a December Windows update\r\n\r\nUser impact: Users may be unable to sign in using Windows Hello after installing a December Windows update.\r\n\r\nMore info: This issue is specific to users on devices running the latest Windows Security update KB5135566.\r\n\r\nCurrent status: We're investigating a potential issue with sign in using Windows Hello and checking for impact to your organization. We'll provide an update within 30 minutes."
+              "content": "Title: Some users may be unable to sign in using Windows Hello after installing a December Windows update\r\n\r\nUser impact: Users may be unable to sign in using Windows Hello after installing a December Windows update.\r\n\r\nMore info: This issue is specific to users on Microsoft Intune-managed devices running Windows 11 with the latest Windows Security update KB5135566 with the Intune policy \"EnableESSwithSupportedPeripherals.\"\r\n\r\nCurrent status: We've identified that a recent update to Windows Enhanced Sign-in Security (ESS) requirements has resulted in some previously supported devices not allowing users to sign in using facial recognition, fingerprint, or a PIN code. As we work to create a fix for this issue, we're validating a potential workaround with a portion of impacted users.\r\n\r\nScope of impact: This issue may impact any users on Microsoft Intune-managed devices running Windows 11 with the latest Windows Security update KB5135566 with the Intune policy \"EnableESSwithSupportedPeripherals.\"\r\n\r\nStart time: Thursday, November 19, 2026, at 6:00 PM UTC\r\n\r\nRoot cause: A recent update to Windows Enhanced Sign-in Security (ESS) requirements is resulting sign-ins on some previously supported biometric devices not working.\r\n\r\nNext update by: Friday, December 11, 2026, at 8:30 PM UTC"
             }
           ],
           "affectedServices": [
