@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T00:39:13.934Z",
+  "lastUpdated": "2026-12-11T01:09:21.907Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -77,41 +77,6 @@
       "id": "OSDPPlatform",
       "issues": [
         {
-          "id": "MO1535688",
-          "title": "Some admins' Microsoft 365 Copilot and Copilot Chat usage reports may be delayed in the Microsoft 365 admin center",
-          "startTime": "2026-11-02T00:00:00Z",
-          "endTime": "2026-11-03T01:20:00Z",
-          "lastModified": "2026-11-03T17:44:54.163Z",
-          "status": "serviceDegradation",
-          "severity": "advisory",
-          "userImpact": "Admins' Copilot and Copilot Chat usage reports were delayed by up to 24 hours in the Microsoft 365 admin center.",
-          "scopeOfImpact": "Some admins' Copilot and Copilot Chat usage reports may have been delayed by up to 24 hours in the Microsoft 365 admin center.\r\n\r\nStart time: Monday, November 2, 2026, at 12:00 AM UTC\r\n\r\nEnd time: Tuesday, November 3, 2026, at 1:20 AM UTC",
-          "rootCause": "A degradation in the upstream data pipeline used to populate Copilot and Copilot Chat usage reports caused impact.\r\n\r\nNext steps: We're investigating why the upstream data pipeline didn't function as intended to implement measures for preventing this problem from happening again in the future.\r\n\r\nThis is the final update for the event.",
-          "nextUpdateBy": "",
-          "feature": "Access",
-          "isResolved": false,
-          "posts": [
-            {
-              "createdAt": "2026-11-03T17:43:57.41Z",
-              "postType": "regular",
-              "content": "Title: Some admins' Microsoft 365 Copilot and Copilot Chat usage reports may be delayed in the Microsoft 365 admin center\r\n\r\nUser impact: Admins' Copilot and Copilot Chat usage reports were delayed by up to 24 hours in the Microsoft 365 admin center.\r\n\r\nFinal status: We've resolved the upstream pipeline degradation, and the affected reporting jobs have completed successfully. After monitoring the service, we've confirmed that Microsoft 365 Copilot and Copilot Chat usage reports have fully recovered across all affected regions.\r\n\r\nScope of impact: Some admins' Copilot and Copilot Chat usage reports may have been delayed by up to 24 hours in the Microsoft 365 admin center.\r\n\r\nStart time: Monday, November 2, 2026, at 12:00 AM UTC\r\n\r\nEnd time: Tuesday, November 3, 2026, at 1:20 AM UTC\r\n\r\nRoot cause: A degradation in the upstream data pipeline used to populate Copilot and Copilot Chat usage reports caused impact.\r\n\r\nNext steps: We're investigating why the upstream data pipeline didn't function as intended to implement measures for preventing this problem from happening again in the future.\r\n\r\nThis is the final update for the event."
-            },
-            {
-              "createdAt": "2026-11-03T01:31:53.253Z",
-              "postType": "regular",
-              "content": "Title: Some admins' Microsoft 365 Copilot and Copilot Chat usage reports may be delayed in the Microsoft 365 admin center\r\n\r\nUser impact: Admins' Copilot and Copilot Chat usage reports may be delayed by 24 hours in the Microsoft 365 admin center.\r\n\r\nCurrent status: We're continuing our efforts to resolve the pipeline degradation and restore reports. We anticipate this may complete by our next scheduled update. \r\n\r\nScope of impact: Some admins' Copilot and Copilot Chat usage reports may be delayed by 24 hours in the Microsoft 365 admin center. This section may be updated as the investigation progresses.\r\n\r\nStart time: Monday, November 2, 2026, at 12:00 AM UTC\r\n\r\nRoot cause: A degradation in the upstream data pipeline used to populate Copilot and Copilot chat usage reports is causing impact.\r\n\r\nNext update by: Tuesday, November 3, 2026, at 7:00 PM UTC"
-            },
-            {
-              "createdAt": "2026-11-02T18:15:57.36Z",
-              "postType": "regular",
-              "content": "Title: Some admins' Microsoft 365 Copilot and Copilot Chat usage reports may be delayed in the Microsoft 365 admin center\r\n\r\nUser impact: Admins' Copilot and Copilot Chat usage reports may be delayed by 24 hours in the Microsoft 365 admin center.\r\n\r\nCurrent status: Our service telemetry has alerted us to ongoing data population delays of approximately 24 hours for Copilot and Copilot Chat usage reports to populate in the Microsoft 365 admin center. We're isolated that a degradation in the upstream data pipeline used to populate these reports is causing impact, and we're working to remediate the degradation to restore reports as soon as possible.\r\n\r\nScope of impact: Some admins' Copilot and Copilot Chat usage reports may be delayed by 24 hours in the Microsoft 365 admin center. This section may be updated as the investigation progresses.\r\n\r\nStart time: Monday, November 2, 2026, at 12:00 AM UTC\r\n\r\nRoot cause: A degradation in the upstream data pipeline used to populate Copilot and Copilot chat usage reports is causing impact.\r\n\r\nNext update by: Tuesday, November 3, 2026, at 3:00 AM UTC"
-            }
-          ],
-          "affectedServices": [
-            "Microsoft 365 suite"
-          ]
-        },
-        {
           "id": "MO1557494",
           "title": "Some users may be unable to view organization information in multiple Microsoft 365 services",
           "startTime": "2026-11-17T15:45:18.34Z",
@@ -166,36 +131,6 @@
             "Exchange Online",
             "Microsoft 365 suite",
             "Microsoft Teams"
-          ]
-        },
-        {
-          "id": "MO1507859",
-          "title": "Some users may be missing the \"Meeting options\" button for Microsoft Teams meetings in multiple Microsoft 365 apps",
-          "startTime": "2026-10-12T20:48:00Z",
-          "endTime": "2026-10-14T18:16:00Z",
-          "lastModified": "2026-10-14T20:22:48.443Z",
-          "status": "serviceDegradation",
-          "severity": "advisory",
-          "userImpact": "Users may have been missing the \"Meeting options\" button for Microsoft Teams meetings in multiple Microsoft 365 apps.",
-          "scopeOfImpact": "This issue impacted some users who may have been missing the \"Meeting options” button when creating standard meetings using multiple Microsoft 365 apps.\r\n\r\nStart time: Monday, October 12, 2026, at 8:48 PM UTC\r\n\r\nEnd time: Wednesday, October 14, 2026, at 6:16 PM UTC",
-          "rootCause": "A tenant filter to disable the \"Meeting options\" button for a specific organization was unintentionally applied broadly to multiple organizations.\r\n\r\nNext steps: \n- We're analyzing the problematic tenant filter to validate why it was applied broadly to further our understanding of how the issue was introduced and to evaluate what actions we can take to prevent similar impact scenarios from occurring in the future.\r\n\r\nThis is the final update for the event.",
-          "nextUpdateBy": "",
-          "feature": "Access",
-          "isResolved": false,
-          "posts": [
-            {
-              "createdAt": "2026-10-14T20:22:32.01Z",
-              "postType": "regular",
-              "content": "Title: Some users may be missing the \"Meeting options\" button for Microsoft Teams meetings in multiple Microsoft 365 apps\r\n\r\nUser impact: Users may have been missing the \"Meeting options\" button for Microsoft Teams meetings in multiple Microsoft 365 apps.\r\n\r\nMore info: This issue was occurring in the following Microsoft 365 apps:\n- Microsoft Teams desktop client\n- Microsoft Teams web client\n- Outlook on the web\n- Outlook desktop client\n \nThe issue only occurred in standard Teams meetings, and live events, webinars, and town halls weren’t affected.\r\n\r\nFinal status: We've validated with a subset of affected users that our rollback of the problematic tenant filter has remediated impact.\r\n\r\nScope of impact: This issue impacted some users who may have been missing the \"Meeting options” button when creating standard meetings using multiple Microsoft 365 apps.\r\n\r\nStart time: Monday, October 12, 2026, at 8:48 PM UTC\r\n\r\nEnd time: Wednesday, October 14, 2026, at 6:16 PM UTC\r\n\r\nRoot cause: A tenant filter to disable the \"Meeting options\" button for a specific organization was unintentionally applied broadly to multiple organizations.\r\n\r\nNext steps: \n- We're analyzing the problematic tenant filter to validate why it was applied broadly to further our understanding of how the issue was introduced and to evaluate what actions we can take to prevent similar impact scenarios from occurring in the future.\r\n\r\nThis is the final update for the event."
-            },
-            {
-              "createdAt": "2026-10-14T19:04:05.747Z",
-              "postType": "regular",
-              "content": "Title: Some users may be missing the \"Meeting options\" button for Microsoft Teams meetings in multiple Microsoft 365 apps\r\n\r\nUser impact: Users may be missing the \"Meeting options\" button for Microsoft Teams meetings in multiple Microsoft 365 apps.\r\n\r\nMore info: This issue is occurring in the following Microsoft 365 apps:\n- Microsoft Teams desktop client\n- Microsoft Teams web client\n- Outlook on the web\n- Outlook desktop client\n \nThe issue only occurs in standard Teams meetings, and live events, webinars, and town halls aren’t affected.\r\n\r\nCurrent status: We've received reports from multiple organizations noting that some users are missing the \"Meeting options\" button for Microsoft Teams meetings in multiple Microsoft 365 apps as listed in the \"More info\" section of this communication. We've isolated that a tenant filter to disable the \"Meetings option\" button for a specific group of users was unintentionally applied broadly. We're rolling back the offending change, and we anticipate impact to be remediated by our next scheduled update.\r\n\r\nScope of impact: This issue impacts some users who may be missing the \"Meeting options” button when creating standard meetings using multiple Microsoft 365 apps. This section may be updated as the investigation progresses.\r\n\r\nStart time: Monday, October 12, 2026, at 8:48 PM UTC\r\n\r\nEstimated time to resolve: We anticipate impact to be resolved by our next scheduled update on Wednesday, October 14, 2026, at 9:00 PM UTC.\r\n\r\nRoot cause: A tenant filter to disable the \"Meeting options\" button for a specific organization was unintentionally applied broadly to multiple organizations.\r\n\r\nNext update by: Wednesday, October 14, 2026, at 9:00 PM UTC"
-            }
-          ],
-          "affectedServices": [
-            "Microsoft 365 suite"
           ]
         }
       ]
