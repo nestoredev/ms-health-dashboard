@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T18:44:53.563Z",
+  "lastUpdated": "2026-12-11T19:15:03.499Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -325,16 +325,21 @@
           "title": "Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams",
           "startTime": "2026-11-03T07:05:00Z",
           "endTime": null,
-          "lastModified": "2026-12-11T18:31:05.077Z",
+          "lastModified": "2026-12-11T18:42:32.33Z",
           "status": "serviceDegradation",
           "severity": "advisory",
           "userImpact": "Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams.",
-          "scopeOfImpact": "Any user attempting to add internal contacts to their speed dial or People app in Microsoft Teams may be impacted.\r\n\r\nEstimated time to resolve: Friday, December 11, 2026",
+          "scopeOfImpact": "Any user attempting to add internal contacts to their speed dial or People app in Microsoft Teams may be impacted.\r\n\r\nStart time: Tuesday, November 3, 2026, at 7:05 AM UTC\r\n\r\nEstimated time to resolve: We expect the fix to complete release by Thursday, December 17, 2026.",
           "rootCause": "A recent fix for an unrelated issue modified the URLs for requests to add internal contacts to their speed dial or People app in Microsoft Teams so that they are too long for the Microsoft Teams client to utilize, resulting in impact.",
-          "nextUpdateBy": "Friday, December 11, 2026, at 7:00 PM UTC",
+          "nextUpdateBy": "Monday, December 14, 2026, at 7:00 PM UTC",
           "feature": "General",
           "isResolved": false,
           "posts": [
+            {
+              "createdAt": "2026-12-11T18:42:32.33Z",
+              "postType": "regular",
+              "content": "Title: Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams\r\n\r\nUser impact: Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams.\r\n\r\nCurrent status: We're continuing to deploy the fix, and most users should now have regained the ability to add internal contacts to their speed dial or People app in Microsoft Teams. We're monitoring the deployment as it progresses across the remaining impacted service infrastructure.\r\n\r\nScope of impact: Any user attempting to add internal contacts to their speed dial or People app in Microsoft Teams may be impacted.\r\n\r\nStart time: Tuesday, November 3, 2026, at 7:05 AM UTC\r\n\r\nEstimated time to resolve: We expect the fix to complete release by Thursday, December 17, 2026.\r\n\r\nRoot cause: A recent fix for an unrelated issue modified the URLs for requests to add internal contacts to their speed dial or People app in Microsoft Teams so that they are too long for the Microsoft Teams client to utilize, resulting in impact.\r\n\r\nNext update by: Monday, December 14, 2026, at 7:00 PM UTC"
+            },
             {
               "createdAt": "2026-12-07T17:42:31.4Z",
               "postType": "regular",
@@ -360,16 +365,21 @@
           "title": "Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs",
           "startTime": "2026-12-11T11:05:49Z",
           "endTime": null,
-          "lastModified": "2026-12-11T17:17:12.947Z",
+          "lastModified": "2026-12-11T18:58:27.69Z",
           "status": "serviceDegradation",
           "severity": "incident",
           "userImpact": "Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs.",
           "scopeOfImpact": "Some users located in Europe, North America, and Asia Pacific who are attempting to retrieve presence information through Microsoft Graph APIs may be intermittently impacted.\r\n\r\nStart time: Thursday, December 10, 2026, at 2:30 AM UTC",
           "rootCause": "A configuration deployment is causing authentication token signature validation failures, which is preventing some applications from successfully retrieving user presence information through Microsoft Graph APIs.",
-          "nextUpdateBy": "Friday, December 11, 2026, at 7:30 PM UTC",
+          "nextUpdateBy": "Monday, December 14, 2026, at 8:00 PM UTC",
           "feature": "Presence",
           "isResolved": false,
           "posts": [
+            {
+              "createdAt": "2026-12-11T18:58:27.69Z",
+              "postType": "regular",
+              "content": "Title: Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs\r\n\r\nUser impact: Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs.\r\n\r\nMore info: Affected requests may fail when apps attempt to retrieve users' availability and presence information. Repeated attempts haven't consistently succeeded.\r\n\r\nCurrent status: We're continuing to monitor the errors in our service health telemetry to ensure that all remaining users are remediated as a result of our reversion of the impacting configuration change.\r\n\r\nScope of impact: Some users located in Europe, North America, and Asia Pacific who are attempting to retrieve presence information through Microsoft Graph APIs may be intermittently impacted.\r\n\r\nStart time: Thursday, December 10, 2026, at 2:30 AM UTC\r\n\r\nRoot cause: A configuration deployment is causing authentication token signature validation failures, which is preventing some applications from successfully retrieving user presence information through Microsoft Graph APIs.\r\n\r\nNext update by: Monday, December 14, 2026, at 8:00 PM UTC"
+            },
             {
               "createdAt": "2026-12-11T17:17:12.947Z",
               "postType": "regular",
