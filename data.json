@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T15:50:51.080Z",
+  "lastUpdated": "2026-12-12T16:20:59.900Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -530,16 +530,21 @@
           "title": "Some users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script error",
           "startTime": "2026-12-12T11:57:09Z",
           "endTime": null,
-          "lastModified": "2026-12-12T14:53:10.24Z",
+          "lastModified": "2026-12-12T15:56:15.597Z",
           "status": "serviceDegradation",
           "severity": "incident",
           "userImpact": "Users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script errors.",
           "scopeOfImpact": "Some users who are attempting to sign in to Microsoft 365 apps may be impacted.",
           "rootCause": "",
-          "nextUpdateBy": "Saturday, December 12, 2026, at 4:30 PM UTC",
+          "nextUpdateBy": "Saturday, December 12, 2026, at 6:00 PM UTC",
           "feature": "Multiple Applications",
           "isResolved": false,
           "posts": [
+            {
+              "createdAt": "2026-12-12T15:56:15.597Z",
+              "postType": "regular",
+              "content": "Title: Some users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script error\n\nUser impact: Users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script errors.\n\nMore info: Users may be repeatedly signed out of Word and Excel and may be unable to sign back in because a script error prevents the sign-in page from loading. Office applications also display a “No Active Packages” error. Some users may also encounter 504 errors.\n \nCurrent status: We're continuing to conduct additional validation cycles to assess the effectiveness of these actions and ensure they can be implemented safely without introducing further service disruption. These additional checks are intended to confirm that the proposed remediation actions achieve the expected results before we proceed with broader deployment. Once validation is complete, we'll begin deploying the remediation actions across the affected environment to restore normal functionality.\n \nScope of impact: Some users who are attempting to sign in to Microsoft 365 apps may be impacted.\n \nNext update by: Saturday, December 12, 2026, at 6:00 PM UTC"
+            },
             {
               "createdAt": "2026-12-12T14:53:10.24Z",
               "postType": "regular",
@@ -1997,52 +2002,6 @@
       "serviceName": "Microsoft Dataverse",
       "affectedServices": [
         "Microsoft Dataverse"
-      ]
-    },
-    {
-      "id": "TM1550488",
-      "title": "Some users may be unable to access or use Microsoft Teams functionality",
-      "startTime": "2026-11-12T14:45:00Z",
-      "endTime": "2026-11-12T15:53:00Z",
-      "lastModified": "2026-11-19T22:13:11.797Z",
-      "status": "postIncidentReviewPublished",
-      "severity": "incident",
-      "userImpact": "Some users may have experienced issues when accessing or using Microsoft Teams functionality.",
-      "scopeOfImpact": "",
-      "rootCause": "",
-      "nextUpdateBy": "",
-      "feature": "General",
-      "isResolved": true,
-      "posts": [
-        {
-          "createdAt": "2026-11-19T22:13:11.797Z",
-          "postType": "regular",
-          "content": "A post-incident report has been published."
-        },
-        {
-          "createdAt": "2026-11-17T00:23:05.02Z",
-          "postType": "regular",
-          "content": "A post-incident report has been published."
-        },
-        {
-          "createdAt": "2026-11-12T17:08:41.617Z",
-          "postType": "regular",
-          "content": "Title: Some users may be unable to access or use Microsoft Teams functionality\n\nUser impact: Some users may have experienced issues when accessing or using Microsoft Teams functionality.\n\nMore info: Affected users may have experienced symptoms including, but not limited to:\n \n- Delays or failures when sending chat messages.\n- Errors when creating or updating chat conversations.\n- Issues retrieving messages or loading conversations.\n- Intermittent failures when using affected Microsoft Teams chat functionality.\n \nAfter further review, we've determined that presence status was not impacted.\n \nFinal status: Our mitigative actions have successfully restored service health and functionality. Customer impact is now fully resolved.\n \nScope of impact: Any user accessing Microsoft Teams services hosted in or routed through the North and South America regions may have been impacted.\n \nStart time: Thursday, November 12, 2026, at 2:45 PM UTC\n \nEnd time: Thursday, November 12, 2026, at 3:53 PM UTC\n \nPreliminary root cause: Resource contention within the underlying service infrastructure resulted in elevated resource utilization, which affected the service's ability to process Microsoft Teams messaging requests as expected.\n \nNext steps:\n-We’re investigating resource utilization balance in the affected service infrastructure to identify improvements to prevent similar issues in the future.\n\nWe'll provide a preliminary Post-Incident Report within two business days and a final Post-Incident Report within five business days."
-        },
-        {
-          "createdAt": "2026-11-12T16:27:26.127Z",
-          "postType": "regular",
-          "content": "Title: Some users may be unable to access or use Microsoft Teams functionality\n\nUser impact: Some users may experience issues when accessing or using Microsoft Teams functionality.\n\nMore info: Affected users may experience symptoms including, but not limited to:\n- Delays or failures when sending chat messages.\n- Errors when creating or updating chat conversations.\n- Issues retrieving messages or loading conversations.\n- Intermittent failures when using affected Microsoft Teams chat functionality.\n\nAfter further review, we've determined that presence status is not impacted.\n \nCurrent status: We're seeing further signs of service improvement, with telemetry indicating a reduction in errors and associated customer impact. While some intermittent errors remain, we're continuing to assess additional mitigation measures to further improve service stability. We're closely monitoring affected functionality to validate sustained recovery.\n \nScope of impact: Any user accessing Microsoft Teams services hosted in or routed through the Americas regions may be impacted. We’re working to better understand the full scope of impact.\n \nNext update by: Thursday, November 12, 2026, at 5:30 PM UTC."
-        },
-        {
-          "createdAt": "2026-11-12T16:06:06.507Z",
-          "postType": "regular",
-          "content": "Title: Some users may be unable to access or use Microsoft Teams functionality\n\nUser impact: Some users may experience issues when accessing or using Microsoft Teams functionality.\n\nMore info: Affected users may experience symptoms including, but not limited to:\n \n- Delays or failures when sending chat messages.\n- Errors when creating or updating chat conversations.\n- Issues retrieving messages or loading conversations.\n- Delays or inaccuracies in presence status updates.\n- Intermittent failures when using affected Microsoft Teams chat functionality.\n \nCurrent status: Our automated recovery features have taken action to restore service, and our telemetry indicates that our actions are effectively reducing impact. Additionally, we’ve identified reported and likely impacted scenarios as we narrow the focus of our investigation, which are listed above in the “more info” section of this communication.\n \nScope of impact: Any user accessing Microsoft Teams services hosted in or routed through the Americas regions may be impacted. We’re working to better understand the full scope of impact.\n \nNext update by: Thursday, November 12, 2026, at 4:30 PM UTC"
-        }
-      ],
-      "serviceName": "Microsoft Teams",
-      "affectedServices": [
-        "Microsoft Teams"
       ]
     }
   ]
