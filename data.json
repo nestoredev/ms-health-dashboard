@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T01:46:54.898Z",
+  "lastUpdated": "2026-12-12T02:17:03.419Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -1886,32 +1886,6 @@
       "serviceName": "Microsoft 365 apps",
       "affectedServices": [
         "Microsoft 365 apps"
-      ]
-    },
-    {
-      "id": "IT1549677",
-      "title": "Users may be unable to install applications on Windows devices through Microsoft Intune",
-      "startTime": "2026-11-12T01:27:26.05Z",
-      "endTime": "2026-11-12T01:57:30.457Z",
-      "lastModified": "2026-11-12T01:58:05.997Z",
-      "status": "serviceRestored",
-      "severity": "advisory",
-      "userImpact": "Users may have been unable to install applications on Windows devices through Microsoft Intune.",
-      "scopeOfImpact": "Users in Central US who attempted to install applications on Windows devices through Microsoft Intune may have been impacted by this event.\r\n\r\nStart time: Wednesday, November 11, 2026, at 8:12 PM UTC\r\n\r\nEnd time: Wednesday, November 11, 2026, at 8:57 PM UTC",
-      "rootCause": "A gateway configuration change caused this impact.\r\n\r\nNext steps: \n- We're investigating the impacting gateway configuration change to better understand what it was intended to do and why impact wasn't caught prior to deployment so that we can prevent impact to installing applications on Windows devices through Microsoft Intune in the future. \r\n\r\nThis is the final update for the event.",
-      "nextUpdateBy": "",
-      "feature": "Microsoft Intune",
-      "isResolved": true,
-      "posts": [
-        {
-          "createdAt": "2026-11-12T01:57:30.457Z",
-          "postType": "regular",
-          "content": "Title: Users may be unable to install applications on Windows devices through Microsoft Intune\r\n\r\nUser impact: Users may have been unable to install applications on Windows devices through Microsoft Intune.\r\n\r\nFinal status: We've been alerted by our automated monitoring system to an issue in which users in Central US may have been unable to install applications on Windows devices through Microsoft Intune. We've identified that a gateway configuration change caused this impact. We've reverted this configuration change to remediate impact and confirmed with our service health telemetry that this issue has been resolved. \r\n\r\nScope of impact: Users in Central US who attempted to install applications on Windows devices through Microsoft Intune may have been impacted by this event.\r\n\r\nStart time: Wednesday, November 11, 2026, at 8:12 PM UTC\r\n\r\nEnd time: Wednesday, November 11, 2026, at 8:57 PM UTC\r\n\r\nRoot cause: A gateway configuration change caused this impact.\r\n\r\nNext steps: \n- We're investigating the impacting gateway configuration change to better understand what it was intended to do and why impact wasn't caught prior to deployment so that we can prevent impact to installing applications on Windows devices through Microsoft Intune in the future. \r\n\r\nThis is the final update for the event."
-        }
-      ],
-      "serviceName": "Microsoft Intune",
-      "affectedServices": [
-        "Microsoft Intune"
       ]
     }
   ]
