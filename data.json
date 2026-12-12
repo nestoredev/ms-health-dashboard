@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T03:47:30.601Z",
+  "lastUpdated": "2026-12-12T04:17:39.078Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -244,55 +244,9 @@
     },
     {
       "service": "Microsoft Intune",
-      "status": "serviceDegradation",
+      "status": "serviceOperational",
       "id": "Intune",
-      "issues": [
-        {
-          "id": "IT1587173",
-          "title": "Users may be unable to see the Microsoft Intune company portal in the Microsoft Store",
-          "startTime": "2026-12-10T16:35:00Z",
-          "endTime": null,
-          "lastModified": "2026-12-11T22:57:22.96Z",
-          "status": "serviceDegradation",
-          "severity": "advisory",
-          "userImpact": "Users may be unable to see the Microsoft Intune company portal in the Microsoft Store.",
-          "scopeOfImpact": "This issue may affect any user attempting to download the Microsoft Intune company portal from the Microsoft Store. This section may be updated as our investigation continues.\r\n\r\nStart time: Thursday, December 10, 2026, at 4:35 PM UTC",
-          "rootCause": "A recent change incorrectly caused the Microsoft Intune company portal to be unavailable in the Microsoft Store, which is resulting in impact.",
-          "nextUpdateBy": "Monday, December 14, 2026, at 11:30 PM UTC",
-          "feature": "Microsoft Intune",
-          "isResolved": false,
-          "posts": [
-            {
-              "createdAt": "2026-12-11T22:57:22.96Z",
-              "postType": "regular",
-              "content": "Title: Users may be unable to see the Microsoft Intune company portal in the Microsoft Store\r\n\r\nUser impact: Users may be unable to see the Microsoft Intune company portal in the Microsoft Store.\r\n\r\nMore info: To get the latest version that doesn't contain the issue and to be able to see the Microsoft Intune company portal in the Microsoft Store, users can uninstall version 11.2.2099.0 from affected devices, then redeploy the Company Portal. If users already have a required assignment for Company Portal in Intune, it should reinstall the app automatically.\r\n\r\nCurrent status: We've identified a dependency required for the fix causing our validations to fail. We're continuing our analysis of the fix and investigating ways to include the dependency and remediate impact. \r\n\r\nScope of impact: This issue may affect any user attempting to download the Microsoft Intune company portal from the Microsoft Store. This section may be updated as our investigation continues.\r\n\r\nStart time: Thursday, December 10, 2026, at 4:35 PM UTC\r\n\r\nRoot cause: A recent change incorrectly caused the Microsoft Intune company portal to be unavailable in the Microsoft Store, which is resulting in impact.\r\n\r\nNext update by: Monday, December 14, 2026, at 11:30 PM UTC"
-            },
-            {
-              "createdAt": "2026-12-11T17:41:47.363Z",
-              "postType": "regular",
-              "content": "Title: Users may be unable to see the Microsoft Intune company portal in the Microsoft Store\r\n\r\nUser impact: Users may be unable to see the Microsoft Intune company portal in the Microsoft Store.\r\n\r\nMore info: To get the latest version that doesn't contain the issue and to be able to see the Microsoft Intune company portal in the Microsoft Store, users can uninstall version 11.2.2099.0 from affected devices, then redeploy the Company Portal. If users already have a required assignment for Company Portal in Intune, it should reinstall the app automatically.\r\n\r\nCurrent status: While the impact to Microsoft Intune company portal availability in the Microsoft Store has been resolved, reverting the update causing that issue removed the new desktop onboarding experience. We're continuing to validate our fix to restore that experience and expect that we'll begin deploying that update to the Microsoft Store by the time of our next update.\r\n\r\nScope of impact: This issue may affect any user attempting to download the Microsoft Intune company portal from the Microsoft Store. This section may be updated as our investigation continues.\r\n\r\nStart time: Thursday, December 10, 2026, at 4:35 PM UTC\r\n\r\nRoot cause: A recent change incorrectly caused the Microsoft Intune company portal to be unavailable in the Microsoft Store, which is resulting in impact.\r\n\r\nNext update by: Friday, December 11, 2026, at 11:00 PM UTC"
-            },
-            {
-              "createdAt": "2026-12-11T01:19:11.593Z",
-              "postType": "regular",
-              "content": "Title: Users may be unable to see the Microsoft Intune company portal in the Microsoft Store\r\n\r\nUser impact: Users may be unable to see the Microsoft Intune company portal in the Microsoft Store.\r\n\r\nMore info: To get the latest version that doesn't contain the issue and to be able to see the Microsoft Intune company portal in the Microsoft Store, users can uninstall version 11.2.2099.0 from affected devices, then redeploy the Company Portal. If users already have a required assignment for Company Portal in Intune, it should reinstall the app automatically.\r\n\r\nCurrent status: We've completed the revert of the recent update version 11.2.2099.0 which caused the Microsoft Intune company portal to be unavailable in the Microsoft Store. The current Windows version now available in the Microsoft store is version 11.2.2044.0. This version doesn't contain the issue that caused the company portal to be unavailable; however, it also doesn't support the newly released desktop onboarding experience. Additional steps have been included above in the More Info section to outline how to uninstall the affected version and get the latest version from the store. We're now working on validating a new version that will both fix the company portal unavailability issue as well as support the newly released desktop onboarding experience. \r\n\r\nScope of impact: This issue may affect any user attempting to download the Microsoft Intune company portal from the Microsoft Store. This section may be updated as our investigation continues.\r\n\r\nStart time: Thursday, December 10, 2026, at 4:35 PM UTC\r\n\r\nRoot cause: A recent change incorrectly caused the Microsoft Intune company portal to be unavailable in the Microsoft Store.\r\n\r\nNext update by: Friday, December 11, 2026, at 6:30 PM UTC"
-            },
-            {
-              "createdAt": "2026-12-10T22:25:16.467Z",
-              "postType": "regular",
-              "content": "Title: Users may be unable to see the Microsoft Intune company portal in the Microsoft Store\r\n\r\nUser impact: Users may be unable to see the Microsoft Intune company portal in the Microsoft Store.\r\n\r\nCurrent status: We've identified that a recent change incorrectly caused the Microsoft Intune company portal to be unavailable in the Microsoft Store. We've reverted this change, and are monitoring as it propagates to confirm the company portal is available and impact is remediated.\r\n\r\nScope of impact: This issue may affect any user attempting to download the Microsoft Intune company portal from the Microsoft Store.\r\n\r\nStart time: Thursday, December 10, 2026, at 4:35 PM UTC\r\n\r\nRoot cause: A recent change incorrectly caused the Microsoft Intune company portal to be unavailable in the Microsoft Store.\r\n\r\nNext update by: Friday, December 11, 2026, at 2:30 AM UTC"
-            },
-            {
-              "createdAt": "2026-12-10T22:16:26.393Z",
-              "postType": "regular",
-              "content": "Title: Users may be unable to see the Microsoft Intune company portal in the Microsoft Store\r\n\r\nUser impact: Users may be unable to see the Microsoft Intune company portal in the Microsoft Store.\r\n\r\nCurrent status: We're investigating a potential issue with Microsoft Intune and checking for impact to your organization. We'll provide an update within 30 minutes."
-            }
-          ],
-          "affectedServices": [
-            "Microsoft Intune"
-          ]
-        }
-      ]
+      "issues": []
     },
     {
       "service": "Microsoft OneDrive",
@@ -674,6 +628,52 @@
     }
   ],
   "history": [
+    {
+      "id": "IT1587173",
+      "title": "Users may be unable to see the Microsoft Intune company portal in the Microsoft Store",
+      "startTime": "2026-12-10T16:35:00Z",
+      "endTime": "2026-12-12T03:46:12.157Z",
+      "lastModified": "2026-12-12T03:46:19.74Z",
+      "status": "serviceRestored",
+      "severity": "advisory",
+      "userImpact": "Users may have been unable to see the Microsoft Intune company portal in the Microsoft Store.",
+      "scopeOfImpact": "This issue may have affected any user who attempted to download the Microsoft Intune company portal from the Microsoft Store.\r\n\r\nStart time: Thursday, December 10, 2026, at 4:35 PM UTC\r\n\r\nEnd time: Saturday, December 12, 2026, at 3:46 AM UTC",
+      "rootCause": "A recent change incorrectly caused the Microsoft Intune company portal to be unavailable in the Microsoft Store, which was resulting in impact.\r\n\r\nNext steps: \n- We’re continuing to analyze how the recent service change was applied to understand why the potential for impact wasn't caught during the update testing and validation phase. These actions will help us to clarify what actions we can take to ensure similar impact doesn't occur in the future and continue our ongoing mission to improve the resilience of our service for all Microsoft Intune users.\r\n\r\nThis is the final update for this event.",
+      "nextUpdateBy": "",
+      "feature": "Microsoft Intune",
+      "isResolved": true,
+      "posts": [
+        {
+          "createdAt": "2026-12-12T03:46:15.777Z",
+          "postType": "regular",
+          "content": "Title: Users may be unable to see the Microsoft Intune company portal in the Microsoft Store\r\n\r\nUser impact: Users may have been unable to see the Microsoft Intune company portal in the Microsoft Store.\r\n\r\nFinal status: We successfully deployed the aforementioned fix throughout the affected infrastructure and after an extended period of monitoring the affected service environment, we’ve confirmed that the issue has been resolved.\r\n\r\nScope of impact: This issue may have affected any user who attempted to download the Microsoft Intune company portal from the Microsoft Store.\r\n\r\nStart time: Thursday, December 10, 2026, at 4:35 PM UTC\r\n\r\nEnd time: Saturday, December 12, 2026, at 3:46 AM UTC\r\n\r\nRoot cause: A recent change incorrectly caused the Microsoft Intune company portal to be unavailable in the Microsoft Store, which was resulting in impact.\r\n\r\nNext steps: \n- We’re continuing to analyze how the recent service change was applied to understand why the potential for impact wasn't caught during the update testing and validation phase. These actions will help us to clarify what actions we can take to ensure similar impact doesn't occur in the future and continue our ongoing mission to improve the resilience of our service for all Microsoft Intune users.\r\n\r\nThis is the final update for this event."
+        },
+        {
+          "createdAt": "2026-12-11T22:57:22.96Z",
+          "postType": "regular",
+          "content": "Title: Users may be unable to see the Microsoft Intune company portal in the Microsoft Store\r\n\r\nUser impact: Users may be unable to see the Microsoft Intune company portal in the Microsoft Store.\r\n\r\nMore info: To get the latest version that doesn't contain the issue and to be able to see the Microsoft Intune company portal in the Microsoft Store, users can uninstall version 11.2.2099.0 from affected devices, then redeploy the Company Portal. If users already have a required assignment for Company Portal in Intune, it should reinstall the app automatically.\r\n\r\nCurrent status: We've identified a dependency required for the fix causing our validations to fail. We're continuing our analysis of the fix and investigating ways to include the dependency and remediate impact. \r\n\r\nScope of impact: This issue may affect any user attempting to download the Microsoft Intune company portal from the Microsoft Store. This section may be updated as our investigation continues.\r\n\r\nStart time: Thursday, December 10, 2026, at 4:35 PM UTC\r\n\r\nRoot cause: A recent change incorrectly caused the Microsoft Intune company portal to be unavailable in the Microsoft Store, which is resulting in impact.\r\n\r\nNext update by: Monday, December 14, 2026, at 11:30 PM UTC"
+        },
+        {
+          "createdAt": "2026-12-11T17:41:47.363Z",
+          "postType": "regular",
+          "content": "Title: Users may be unable to see the Microsoft Intune company portal in the Microsoft Store\r\n\r\nUser impact: Users may be unable to see the Microsoft Intune company portal in the Microsoft Store.\r\n\r\nMore info: To get the latest version that doesn't contain the issue and to be able to see the Microsoft Intune company portal in the Microsoft Store, users can uninstall version 11.2.2099.0 from affected devices, then redeploy the Company Portal. If users already have a required assignment for Company Portal in Intune, it should reinstall the app automatically.\r\n\r\nCurrent status: While the impact to Microsoft Intune company portal availability in the Microsoft Store has been resolved, reverting the update causing that issue removed the new desktop onboarding experience. We're continuing to validate our fix to restore that experience and expect that we'll begin deploying that update to the Microsoft Store by the time of our next update.\r\n\r\nScope of impact: This issue may affect any user attempting to download the Microsoft Intune company portal from the Microsoft Store. This section may be updated as our investigation continues.\r\n\r\nStart time: Thursday, December 10, 2026, at 4:35 PM UTC\r\n\r\nRoot cause: A recent change incorrectly caused the Microsoft Intune company portal to be unavailable in the Microsoft Store, which is resulting in impact.\r\n\r\nNext update by: Friday, December 11, 2026, at 11:00 PM UTC"
+        },
+        {
+          "createdAt": "2026-12-11T01:19:11.593Z",
+          "postType": "regular",
+          "content": "Title: Users may be unable to see the Microsoft Intune company portal in the Microsoft Store\r\n\r\nUser impact: Users may be unable to see the Microsoft Intune company portal in the Microsoft Store.\r\n\r\nMore info: To get the latest version that doesn't contain the issue and to be able to see the Microsoft Intune company portal in the Microsoft Store, users can uninstall version 11.2.2099.0 from affected devices, then redeploy the Company Portal. If users already have a required assignment for Company Portal in Intune, it should reinstall the app automatically.\r\n\r\nCurrent status: We've completed the revert of the recent update version 11.2.2099.0 which caused the Microsoft Intune company portal to be unavailable in the Microsoft Store. The current Windows version now available in the Microsoft store is version 11.2.2044.0. This version doesn't contain the issue that caused the company portal to be unavailable; however, it also doesn't support the newly released desktop onboarding experience. Additional steps have been included above in the More Info section to outline how to uninstall the affected version and get the latest version from the store. We're now working on validating a new version that will both fix the company portal unavailability issue as well as support the newly released desktop onboarding experience. \r\n\r\nScope of impact: This issue may affect any user attempting to download the Microsoft Intune company portal from the Microsoft Store. This section may be updated as our investigation continues.\r\n\r\nStart time: Thursday, December 10, 2026, at 4:35 PM UTC\r\n\r\nRoot cause: A recent change incorrectly caused the Microsoft Intune company portal to be unavailable in the Microsoft Store.\r\n\r\nNext update by: Friday, December 11, 2026, at 6:30 PM UTC"
+        },
+        {
+          "createdAt": "2026-12-10T22:25:16.467Z",
+          "postType": "regular",
+          "content": "Title: Users may be unable to see the Microsoft Intune company portal in the Microsoft Store\r\n\r\nUser impact: Users may be unable to see the Microsoft Intune company portal in the Microsoft Store.\r\n\r\nCurrent status: We've identified that a recent change incorrectly caused the Microsoft Intune company portal to be unavailable in the Microsoft Store. We've reverted this change, and are monitoring as it propagates to confirm the company portal is available and impact is remediated.\r\n\r\nScope of impact: This issue may affect any user attempting to download the Microsoft Intune company portal from the Microsoft Store.\r\n\r\nStart time: Thursday, December 10, 2026, at 4:35 PM UTC\r\n\r\nRoot cause: A recent change incorrectly caused the Microsoft Intune company portal to be unavailable in the Microsoft Store.\r\n\r\nNext update by: Friday, December 11, 2026, at 2:30 AM UTC"
+        }
+      ],
+      "serviceName": "Microsoft Intune",
+      "affectedServices": [
+        "Microsoft Intune"
+      ]
+    },
     {
       "id": "MO1587500",
       "title": "Some users may be unable to sign in using Windows Hello after installing a December Windows update",
