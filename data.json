@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T12:49:58.904Z",
+  "lastUpdated": "2026-12-12T13:20:08.912Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -82,7 +82,7 @@
           "startTime": "2026-12-12T07:01:29Z",
           "endTime": null,
           "lastModified": "2026-12-12T10:53:53.543Z",
-          "status": "investigating",
+          "status": "serviceDegradation",
           "severity": "advisory",
           "userImpact": "Users may experience issues with some Microsoft 365 Education features within Teams and OneNote.",
           "scopeOfImpact": "Any user attempting to use some Microsoft 365 Education features in Teams and OneNote may be impacted.",
@@ -263,9 +263,35 @@
     },
     {
       "service": "Planner",
-      "status": "serviceOperational",
+      "status": "serviceDegradation",
       "id": "Planner",
-      "issues": []
+      "issues": [
+        {
+          "id": "PL1589395",
+          "title": "Users may experience issues accessing or using Microsoft Planner across multiple Microsoft 365 services",
+          "startTime": "2026-12-12T12:47:29Z",
+          "endTime": null,
+          "lastModified": "2026-12-12T12:58:25.333Z",
+          "status": "serviceDegradation",
+          "severity": "advisory",
+          "userImpact": "Users may be unable to access or use some Microsoft Planner features across Microsoft 365 services.",
+          "scopeOfImpact": "Any user attempting to access or use Microsoft Planner through the affected Microsoft 365 applications, Microsoft Graph APIs, or Teams meeting task integrations may be impacted.",
+          "rootCause": "",
+          "nextUpdateBy": "Sunday, December 13, 2026, 12:30 PM UTC",
+          "feature": "Create plan",
+          "isResolved": false,
+          "posts": [
+            {
+              "createdAt": "2026-12-12T12:58:25.333Z",
+              "postType": "regular",
+              "content": "Title: Users may experience issues accessing or using Microsoft Planner across multiple Microsoft 365 services\n\nUser impact: Users may be unable to access or use some Microsoft Planner features across Microsoft 365 services.\n\nMore info: Users may experience the following issues:\n \n- Microsoft Planner apps: Planner features may be partially or completely unavailable when accessed through the web, Microsoft Teams, Outlook, Microsoft 365 Copilot, Teams Mobile, or the Planner mobile app.\n \n- Microsoft Graph APIs: Requests to access or manage Planner information through Microsoft Graph APIs may fail or behave unexpectedly. This may also affect applications and automated workflows that depend on these connections.\n \n- Microsoft Teams meetings: Tasks created during Teams meetings may not synchronize with Planner or may not appear as expected.\n \nCurrent status: We've identified the underlying cause of the issue impacting Microsoft Planner across multiple Microsoft 365 services and have identified potential remediation actions to restore normal service functionality. We're progressing through a series of validation phases to assess the effectiveness of these actions and determine whether they can be safely deployed without introducing additional service disruption. This phased approach will allow us to evaluate the results of each validation cycle and make any necessary adjustments before proceeding with broader deployment. We'll continue reviewing the outcomes of these validation efforts and provide further updates as we progress toward restoring normal service functionality.\n \nScope of impact: Any user attempting to access or use Microsoft Planner through the affected Microsoft 365 applications, Microsoft Graph APIs, or Teams meeting task integrations may be impacted.\n \nNext update by: Sunday, December 13, 2026, 12:30 PM UTC"
+            }
+          ],
+          "affectedServices": [
+            "Planner"
+          ]
+        }
+      ]
     },
     {
       "service": "Sway",
@@ -382,7 +408,7 @@
           "startTime": "2026-12-12T07:01:29Z",
           "endTime": null,
           "lastModified": "2026-12-12T10:53:53.543Z",
-          "status": "investigating",
+          "status": "serviceDegradation",
           "severity": "advisory",
           "userImpact": "Users may experience issues with some Microsoft 365 Education features within Teams and OneNote.",
           "scopeOfImpact": "Any user attempting to use some Microsoft 365 Education features in Teams and OneNote may be impacted.",
@@ -486,16 +512,41 @@
     },
     {
       "service": "Microsoft 365 apps",
-      "status": "investigating",
+      "status": "serviceDegradation",
       "id": "O365Client",
       "issues": [
+        {
+          "id": "OP1589375",
+          "title": "Some users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the login page because of script errors",
+          "startTime": "2026-12-12T11:57:09.727Z",
+          "endTime": null,
+          "lastModified": "2026-12-12T13:03:57.44Z",
+          "status": "serviceDegradation",
+          "severity": "advisory",
+          "userImpact": "Users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the login page because of script errors.",
+          "scopeOfImpact": "Some users who are attempting to sign in to Microsoft 365 apps may be impacted.",
+          "rootCause": "",
+          "nextUpdateBy": "Saturday, December 12, 2026, at 2:30 PM UTC",
+          "feature": "Multiple Applications",
+          "isResolved": false,
+          "posts": [
+            {
+              "createdAt": "2026-12-12T12:09:28.643Z",
+              "postType": "regular",
+              "content": "Title: Some users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the login page because of script errors\r\n\r\nUser impact: Users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the login page because of script errors.\r\n\r\nMore info: Users may repeatedly signed out of Word and Excel and cannot reauthenticate because a script error prevents the login page from loading. Office applications also display a “No Active Packages” error. Some users may also encounter 504 errors.\r\n\r\nCurrent status: We’re reviewing details provided in the support case to determine the next steps needed to resolve this issue.\r\n\r\nScope of impact: Some users who are attempting to sign in to Microsoft 365 apps may be impacted.\r\n\r\nNext update by: Saturday, December 12, 2026, at 2:30 PM UTC"
+            }
+          ],
+          "affectedServices": [
+            "Microsoft 365 apps"
+          ]
+        },
         {
           "id": "MO1589093",
           "title": "Users may experience issues with some Microsoft 365 Education features within Teams and OneNote",
           "startTime": "2026-12-12T07:01:29Z",
           "endTime": null,
           "lastModified": "2026-12-12T10:53:53.543Z",
-          "status": "investigating",
+          "status": "serviceDegradation",
           "severity": "advisory",
           "userImpact": "Users may experience issues with some Microsoft 365 Education features within Teams and OneNote.",
           "scopeOfImpact": "Any user attempting to use some Microsoft 365 Education features in Teams and OneNote may be impacted.",
