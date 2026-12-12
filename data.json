@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T17:51:25.828Z",
+  "lastUpdated": "2026-12-12T18:21:34.173Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -526,51 +526,6 @@
       "id": "O365Client",
       "issues": [
         {
-          "id": "OP1589375",
-          "title": "Some users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script error",
-          "startTime": "2026-12-12T11:57:09Z",
-          "endTime": null,
-          "lastModified": "2026-12-12T17:19:28.733Z",
-          "status": "serviceDegradation",
-          "severity": "incident",
-          "userImpact": "Users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script errors.",
-          "scopeOfImpact": "Some users who are attempting to sign in to Microsoft 365 apps may be impacted.",
-          "rootCause": "",
-          "nextUpdateBy": "Saturday, December 12, 2026, at 8:00 PM UTC",
-          "feature": "Multiple Applications",
-          "isResolved": false,
-          "posts": [
-            {
-              "createdAt": "2026-12-12T17:19:28.733Z",
-              "postType": "regular",
-              "content": "Title: Some users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script error\n\nUser impact: Users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script errors.\n\nMore info: Users may be repeatedly signed out of Word and Excel and may be unable to sign back in because a script error prevents the sign-in page from loading. Office applications also display a “No Active Packages” error. Some users may also encounter 504 errors.\n \nCurrent status: We implemented our remediation actions, and our telemetry has shown recovery. We also confirmed with some previously affected users that they are now able to sign in. We're validating that no further actions are required to resolve impact. \n \nScope of impact: Some users who are attempting to sign in to Microsoft 365 apps may be impacted.\n \nNext update by: Saturday, December 12, 2026, at 8:00 PM UTC"
-            },
-            {
-              "createdAt": "2026-12-12T15:56:15.597Z",
-              "postType": "regular",
-              "content": "Title: Some users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script error\n\nUser impact: Users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script errors.\n\nMore info: Users may be repeatedly signed out of Word and Excel and may be unable to sign back in because a script error prevents the sign-in page from loading. Office applications also display a “No Active Packages” error. Some users may also encounter 504 errors.\n \nCurrent status: We're continuing to conduct additional validation cycles to assess the effectiveness of these actions and ensure they can be implemented safely without introducing further service disruption. These additional checks are intended to confirm that the proposed remediation actions achieve the expected results before we proceed with broader deployment. Once validation is complete, we'll begin deploying the remediation actions across the affected environment to restore normal functionality.\n \nScope of impact: Some users who are attempting to sign in to Microsoft 365 apps may be impacted.\n \nNext update by: Saturday, December 12, 2026, at 6:00 PM UTC"
-            },
-            {
-              "createdAt": "2026-12-12T14:53:10.24Z",
-              "postType": "regular",
-              "content": "Title: Some users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script error\n\nUser impact: Users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script errors.\n\nMore info: Users may be repeatedly signed out of Word and Excel and may be unable to sign back in because a script error prevents the sign-in page from loading. Office applications also display a “No Active Packages” error. Some users may also encounter 504 errors.\n\nCurrent status: We've identified the underlying cause and potential remediation actions to restore normal service functionality. We're validating these actions in phases to confirm their effectiveness and minimise the risk of further disruption before broader deployment. We'll assess the results, make any necessary adjustments, and provide updates as validation progresses.\n\nScope of impact: Some users who are attempting to sign in to Microsoft 365 apps may be impacted.\n\nNext update by: Saturday, December 12, 2026, at 4:30 PM UTC"
-            },
-            {
-              "createdAt": "2026-12-12T14:30:19.49Z",
-              "postType": "regular",
-              "content": "Title: Some users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script errors\r\n\r\nUser impact: Users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script errors.\r\n\r\nMore info: Users may be repeatedly signed out of Word and Excel and may be unable to sign back in because a script error prevents the sign-in page from loading. Office applications also display a “No Active Packages” error. Some users may also encounter 504 errors.\r\n\r\nCurrent status: We’re analyzing diagnostic logs, support details, and infrastructure changes to determine the next steps toward developing a mitigation plan.\r\n\r\nScope of impact: Some users who are attempting to sign in to Microsoft 365 apps may be impacted.\r\n\r\nNext update by: Saturday, December 12, 2026, at 4:30 PM UTC"
-            },
-            {
-              "createdAt": "2026-12-12T12:09:28.643Z",
-              "postType": "regular",
-              "content": "Title: Some users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the login page because of script errors\r\n\r\nUser impact: Users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the login page because of script errors.\r\n\r\nMore info: Users may repeatedly signed out of Word and Excel and cannot reauthenticate because a script error prevents the login page from loading. Office applications also display a “No Active Packages” error. Some users may also encounter 504 errors.\r\n\r\nCurrent status: We’re reviewing details provided in the support case to determine the next steps needed to resolve this issue.\r\n\r\nScope of impact: Some users who are attempting to sign in to Microsoft 365 apps may be impacted.\r\n\r\nNext update by: Saturday, December 12, 2026, at 2:30 PM UTC"
-            }
-          ],
-          "affectedServices": [
-            "Microsoft 365 apps"
-          ]
-        },
-        {
           "id": "MO1589093",
           "title": "Users may experience issues with some Microsoft 365 Education features within Teams and OneNote",
           "startTime": "2026-12-12T07:01:29Z",
@@ -826,6 +781,52 @@
     }
   ],
   "history": [
+    {
+      "id": "OP1589375",
+      "title": "Some users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script error",
+      "startTime": "2026-12-12T09:45:00Z",
+      "endTime": "2026-12-12T17:45:00Z",
+      "lastModified": "2026-12-12T18:11:38.193Z",
+      "status": "serviceRestored",
+      "severity": "incident",
+      "userImpact": "Users repeatedly received Microsoft 365 sign-in prompts but couldn't view the sign-in page because of script errors.",
+      "scopeOfImpact": "Some users who were attempting to sign in to Microsoft 365 apps may have been impacted.\n\nStart time: Saturday, December 12, 2026, at 9:45 AM UTC\n\nEnd time: Saturday, December 12, 2026, at 5:45 PM UTC \n\nPreliminary",
+      "rootCause": "An issue with the Office Discovery service was causing impact to Office desktop client access.\n\nNext steps: \n- We're reviewing ways to more quickly restore service in the future. \n\nWe'll provide a preliminary Post-Incident Report within two business days and a final Post-Incident Report within five business days.",
+      "nextUpdateBy": "",
+      "feature": "Multiple Applications",
+      "isResolved": true,
+      "posts": [
+        {
+          "createdAt": "2026-12-12T18:09:24.26Z",
+          "postType": "regular",
+          "content": "Title: Some users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script error\n\nUser impact: Users repeatedly received Microsoft 365 sign-in prompts but couldn't view the sign-in page because of script errors.\n\nMore info: Users may have been repeatedly signed out of Word and Excel and may have been unable to sign back in because a script error prevented the sign-in page from loading. Office applications also displayed a “No Active Packages” error. Some users may have also encountered 504 errors.\n\nFinal status: After additional monitoring and confirmation from affected users, we've confirmed that impact is resolved. \n\nScope of impact: Some users who were attempting to sign in to Microsoft 365 apps may have been impacted.\n\nStart time: Saturday, December 12, 2026, at 9:45 AM UTC\n\nEnd time: Saturday, December 12, 2026, at 5:45 PM UTC \n\nPreliminary root cause: An issue with the Office Discovery service was causing impact to Office desktop client access.\n\nNext steps: \n- We're reviewing ways to more quickly restore service in the future. \n\nWe'll provide a preliminary Post-Incident Report within two business days and a final Post-Incident Report within five business days."
+        },
+        {
+          "createdAt": "2026-12-12T17:19:28.733Z",
+          "postType": "regular",
+          "content": "Title: Some users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script error\n\nUser impact: Users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script errors.\n\nMore info: Users may be repeatedly signed out of Word and Excel and may be unable to sign back in because a script error prevents the sign-in page from loading. Office applications also display a “No Active Packages” error. Some users may also encounter 504 errors.\n \nCurrent status: We implemented our remediation actions, and our telemetry has shown recovery. We also confirmed with some previously affected users that they are now able to sign in. We're validating that no further actions are required to resolve impact. \n \nScope of impact: Some users who are attempting to sign in to Microsoft 365 apps may be impacted.\n \nNext update by: Saturday, December 12, 2026, at 8:00 PM UTC"
+        },
+        {
+          "createdAt": "2026-12-12T15:56:15.597Z",
+          "postType": "regular",
+          "content": "Title: Some users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script error\n\nUser impact: Users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script errors.\n\nMore info: Users may be repeatedly signed out of Word and Excel and may be unable to sign back in because a script error prevents the sign-in page from loading. Office applications also display a “No Active Packages” error. Some users may also encounter 504 errors.\n \nCurrent status: We're continuing to conduct additional validation cycles to assess the effectiveness of these actions and ensure they can be implemented safely without introducing further service disruption. These additional checks are intended to confirm that the proposed remediation actions achieve the expected results before we proceed with broader deployment. Once validation is complete, we'll begin deploying the remediation actions across the affected environment to restore normal functionality.\n \nScope of impact: Some users who are attempting to sign in to Microsoft 365 apps may be impacted.\n \nNext update by: Saturday, December 12, 2026, at 6:00 PM UTC"
+        },
+        {
+          "createdAt": "2026-12-12T14:53:10.24Z",
+          "postType": "regular",
+          "content": "Title: Some users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script error\n\nUser impact: Users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script errors.\n\nMore info: Users may be repeatedly signed out of Word and Excel and may be unable to sign back in because a script error prevents the sign-in page from loading. Office applications also display a “No Active Packages” error. Some users may also encounter 504 errors.\n\nCurrent status: We've identified the underlying cause and potential remediation actions to restore normal service functionality. We're validating these actions in phases to confirm their effectiveness and minimise the risk of further disruption before broader deployment. We'll assess the results, make any necessary adjustments, and provide updates as validation progresses.\n\nScope of impact: Some users who are attempting to sign in to Microsoft 365 apps may be impacted.\n\nNext update by: Saturday, December 12, 2026, at 4:30 PM UTC"
+        },
+        {
+          "createdAt": "2026-12-12T14:30:19.49Z",
+          "postType": "regular",
+          "content": "Title: Some users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script errors\r\n\r\nUser impact: Users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script errors.\r\n\r\nMore info: Users may be repeatedly signed out of Word and Excel and may be unable to sign back in because a script error prevents the sign-in page from loading. Office applications also display a “No Active Packages” error. Some users may also encounter 504 errors.\r\n\r\nCurrent status: We’re analyzing diagnostic logs, support details, and infrastructure changes to determine the next steps toward developing a mitigation plan.\r\n\r\nScope of impact: Some users who are attempting to sign in to Microsoft 365 apps may be impacted.\r\n\r\nNext update by: Saturday, December 12, 2026, at 4:30 PM UTC"
+        }
+      ],
+      "serviceName": "Microsoft 365 apps",
+      "affectedServices": [
+        "Microsoft 365 apps"
+      ]
+    },
     {
       "id": "IT1587173",
       "title": "Users may be unable to see the Microsoft Intune company portal in the Microsoft Store",
