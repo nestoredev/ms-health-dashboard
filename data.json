@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T17:21:16.832Z",
+  "lastUpdated": "2026-12-12T17:51:25.828Z",
   "services": [
     {
       "service": "Exchange Online",
@@ -530,16 +530,21 @@
           "title": "Some users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script error",
           "startTime": "2026-12-12T11:57:09Z",
           "endTime": null,
-          "lastModified": "2026-12-12T15:56:15.597Z",
+          "lastModified": "2026-12-12T17:19:28.733Z",
           "status": "serviceDegradation",
           "severity": "incident",
           "userImpact": "Users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script errors.",
           "scopeOfImpact": "Some users who are attempting to sign in to Microsoft 365 apps may be impacted.",
           "rootCause": "",
-          "nextUpdateBy": "Saturday, December 12, 2026, at 6:00 PM UTC",
+          "nextUpdateBy": "Saturday, December 12, 2026, at 8:00 PM UTC",
           "feature": "Multiple Applications",
           "isResolved": false,
           "posts": [
+            {
+              "createdAt": "2026-12-12T17:19:28.733Z",
+              "postType": "regular",
+              "content": "Title: Some users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script error\n\nUser impact: Users may repeatedly receive Microsoft 365 sign-in prompts but cannot view the sign-in page because of script errors.\n\nMore info: Users may be repeatedly signed out of Word and Excel and may be unable to sign back in because a script error prevents the sign-in page from loading. Office applications also display a “No Active Packages” error. Some users may also encounter 504 errors.\n \nCurrent status: We implemented our remediation actions, and our telemetry has shown recovery. We also confirmed with some previously affected users that they are now able to sign in. We're validating that no further actions are required to resolve impact. \n \nScope of impact: Some users who are attempting to sign in to Microsoft 365 apps may be impacted.\n \nNext update by: Saturday, December 12, 2026, at 8:00 PM UTC"
+            },
             {
               "createdAt": "2026-12-12T15:56:15.597Z",
               "postType": "regular",
